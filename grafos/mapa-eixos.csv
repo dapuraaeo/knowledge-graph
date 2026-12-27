@@ -1,0 +1,21 @@
+grafo,nome,eixo
+G1,Busca e SEO,E01
+G1,Busca e SEO,E05
+G1,Busca e SEO,E11
+G2,AEO e mecanismos de resposta,E02
+G2,AEO e mecanismos de resposta,E05
+G2,AEO e mecanismos de resposta,E13
+G3,GEO e inteligência artificial generativa,E03
+G3,GEO e inteligência artificial generativa,E04
+G3,GEO e inteligência artificial generativa,E06
+G4,Engenharia semântica,E07
+G4,Engenharia semântica,E08
+G5,Dados estruturados,E09
+G5,Dados estruturados,E11
+G6,Conteúdo e distribuição,E10
+G6,Conteúdo e distribuição,E12
+G7,"Menção, citação e autoridade",E12
+G7,"Menção, citação e autoridade",E13
+G8,Monitoramento e avaliação,E14
+G8,Monitoramento e avaliação,E15
+G8,Monitoramento e avaliação,E16
