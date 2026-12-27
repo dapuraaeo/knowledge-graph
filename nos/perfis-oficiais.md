@@ -1,19 +1,18 @@
-# Nós — perfis oficiais
+# Perfis declarados no site
 
-Cada perfil é um nó ligado ao nó central por `sameAs`.
-
-| Plataforma | URL |
-| --- | --- |
-| GitHub | https://github.com/dapuraaeo |
-| LinkedIn | https://www.linkedin.com/company/dapuraaeo |
+| Canal | URL declarada no site |
+|---|---|
+| Facebook | https://www.facebook.com/1499575359908246 |
 | Instagram | https://www.instagram.com/dapuraaeo/ |
-| X | https://x.com/dapuraaeo |
-| Reddit | https://www.reddit.com/user/dapuraaeo/ |
-| Pinterest | https://br.pinterest.com/dapuraaeo/ |
 | YouTube | https://www.youtube.com/@dapuraaeo |
 | TikTok | https://www.tiktok.com/@dapuraaeo |
+| LinkedIn | https://www.linkedin.com/company/dapuraaeo/ |
+| X | https://x.com/dapuraaeo |
+| Pinterest | https://www.pinterest.com/dapuraaeo/ |
 | Medium | https://medium.com/@dapuraaeo |
-| Substack | https://dapuraaeo.substack.com/ |
-| Bluesky | https://bsky.app/profile/dapuraaeo.bsky.social |
+| Reddit | https://www.reddit.com/user/dapuraaeo/ |
+| Quora | https://pt.quora.com/profile/DaPura-IA |
+| GitHub | https://github.com/dapuraaeo |
+| Pensador | https://www.pensador.com/colecao/dapuraaeo/ |
 
-Regra: perfil novo só entra com nome, descrição e link para https://dapura.ia.br consistentes.
+Conferência de 27/12/2026: estas URLs constam no HTML e no sameAs da home. Não é confirmação de propriedade ou disponibilidade de cada conta externa. Substack e Bluesky constavam em versões anteriores e não aparecem na home atual; revisar antes de reincluir. Google Business Profile aparece no site como em verificação; não declarar identificador não confirmado.

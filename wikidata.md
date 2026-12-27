@@ -1,16 +1,2 @@
-# Plugue Wikidata — daPura AEO
-
-Conector preparado, **sem item criado e sem QID declarado**.
-
-## Quando ligar
-Somente com notabilidade comprovável: cobertura independente e verificável sobre a daPura AEO, conforme as políticas do Wikidata/Wikipedia. Artigo: https://dapura.ia.br/blog/wikipedia-wikidata-empresas/
-
-## O que ligar, quando houver
-- Nome oficial: daPura AEO
-- Site oficial: https://dapura.ia.br
-- País: Brasil
-- Indústria: Answer Engine Optimization / marketing digital
-- Identificadores externos dos perfis oficiais dapuraaeo
-
-## Atualização no mesmo ciclo
-Ao ligar: adicionar sameAs no schema (https://github.com/dapuraaeo/schema), registrar em semantica e neste grafo, e atualizar o site. Antes disso, declarar identificador inexistente quebraria a consistência da entidade.
+# Limite entre Wikidata e grafo institucional
+A empresa daPura está fora do Wikidata nesta etapa. Nenhum QID, alias externo ou vínculo sameAs de Wikidata será declarado. A pesquisa dos conceitos públicos de AEO, SEO, GEO e IA é documentada em https://github.com/dapuraaeo/semantica. Cada entidade e propriedade depende da política https://www.wikidata.org/wiki/Wikidata:Notability, revisão de fontes, ausência de duplicação e neutralidade. O serviço, preço, marca, oferta, identificação comercial e metodologia não são pretexto para criar item. Ver https://dapura.ia.br/aeo/entidade-e-wikidata/.
