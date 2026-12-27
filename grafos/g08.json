@@ -1,0 +1,235 @@
+{
+  "grafo": "G8",
+  "nome": "Monitoramento e avaliação",
+  "versao": "2026-12-27",
+  "escopo": "representacao interna; nao afirma relacoes no Wikidata",
+  "eixos": [
+    "E14",
+    "E15",
+    "E16"
+  ],
+  "nos": [
+    {
+      "id": "c-11cc777c8984549a",
+      "rotulo": "participação de voz",
+      "eixo": "E14",
+      "qid": null,
+      "status": "pesquisar_existencia_e_notabilidade"
+    },
+    {
+      "id": "c-1b00dd431065a30e",
+      "rotulo": "análise de concorrência",
+      "eixo": "E15",
+      "qid": null,
+      "status": "pesquisar_existencia_e_notabilidade"
+    },
+    {
+      "id": "c-1fe471067bce1dfc",
+      "rotulo": "taxa de recomendação",
+      "eixo": "E14",
+      "qid": null,
+      "status": "pesquisar_existencia_e_notabilidade"
+    },
+    {
+      "id": "c-3d119f7942924710",
+      "rotulo": "benchmarking",
+      "eixo": "E15",
+      "qid": null,
+      "status": "pesquisar_existencia_e_notabilidade"
+    },
+    {
+      "id": "c-5874449362f193f7",
+      "rotulo": "inteligência competitiva",
+      "eixo": "E15",
+      "qid": null,
+      "status": "pesquisar_existencia_e_notabilidade"
+    },
+    {
+      "id": "c-5972178c511ffc15",
+      "rotulo": "avaliação humana",
+      "eixo": "E16",
+      "qid": null,
+      "status": "pesquisar_existencia_e_notabilidade"
+    },
+    {
+      "id": "c-5b219a57cbee17d8",
+      "rotulo": "factualidade",
+      "eixo": "E16",
+      "qid": null,
+      "status": "pesquisar_existencia_e_notabilidade"
+    },
+    {
+      "id": "c-626f8b6503951a84",
+      "rotulo": "indicador de desempenho",
+      "eixo": "E14",
+      "qid": null,
+      "status": "pesquisar_existencia_e_notabilidade"
+    },
+    {
+      "id": "c-63687086756963b5",
+      "rotulo": "alucinação em IA",
+      "eixo": "E16",
+      "qid": null,
+      "status": "pesquisar_existencia_e_notabilidade"
+    },
+    {
+      "id": "c-68752874c1080743",
+      "rotulo": "precisão",
+      "eixo": "E16",
+      "qid": null,
+      "status": "pesquisar_existencia_e_notabilidade"
+    },
+    {
+      "id": "c-781bf2b6768ca787",
+      "rotulo": "visibilidade",
+      "eixo": "E14",
+      "qid": null,
+      "status": "pesquisar_existencia_e_notabilidade"
+    },
+    {
+      "id": "c-79c69cc5185623c8",
+      "rotulo": "cobertura",
+      "eixo": "E16",
+      "qid": null,
+      "status": "pesquisar_existencia_e_notabilidade"
+    },
+    {
+      "id": "c-81718139995f8cb0",
+      "rotulo": "menção de marca",
+      "eixo": "E12",
+      "qid": null,
+      "status": "pesquisar_existencia_e_notabilidade"
+    },
+    {
+      "id": "c-895a38b08f31a9eb",
+      "rotulo": "comparação de desempenho",
+      "eixo": "E15",
+      "qid": null,
+      "status": "pesquisar_existencia_e_notabilidade"
+    },
+    {
+      "id": "c-9184508c1b49c2bf",
+      "rotulo": "impressão",
+      "eixo": "E14",
+      "qid": null,
+      "status": "pesquisar_existencia_e_notabilidade"
+    },
+    {
+      "id": "c-bf91cdbe9dbeae5c",
+      "rotulo": "taxa de citação",
+      "eixo": "E14",
+      "qid": null,
+      "status": "pesquisar_existencia_e_notabilidade"
+    },
+    {
+      "id": "c-d0b5f0c3845a1385",
+      "rotulo": "taxa de cliques",
+      "eixo": "E14",
+      "qid": null,
+      "status": "pesquisar_existencia_e_notabilidade"
+    },
+    {
+      "id": "c-d75149d489d435f5",
+      "rotulo": "análise da web",
+      "eixo": "E14",
+      "qid": null,
+      "status": "pesquisar_existencia_e_notabilidade"
+    },
+    {
+      "id": "c-debca8b2e80fd992",
+      "rotulo": "confiança",
+      "eixo": "E16",
+      "qid": null,
+      "status": "pesquisar_existencia_e_notabilidade"
+    },
+    {
+      "id": "c-df6ec26edfd763f5",
+      "rotulo": "exatidão",
+      "eixo": "E16",
+      "qid": null,
+      "status": "pesquisar_existencia_e_notabilidade"
+    },
+    {
+      "id": "c-e1a27947b2b19acc",
+      "rotulo": "qualidade da informação",
+      "eixo": "E16",
+      "qid": null,
+      "status": "pesquisar_existencia_e_notabilidade"
+    },
+    {
+      "id": "c-eec25076d7f4c7d7",
+      "rotulo": "citação",
+      "eixo": "E13",
+      "qid": null,
+      "status": "pesquisar_existencia_e_notabilidade"
+    },
+    {
+      "id": "c-f8aa37d8f9a7b0d7",
+      "rotulo": "reprodutibilidade",
+      "eixo": "E16",
+      "qid": null,
+      "status": "pesquisar_existencia_e_notabilidade"
+    },
+    {
+      "id": "c-fc207c03619468c2",
+      "rotulo": "avaliação de respostas",
+      "eixo": "E16",
+      "qid": null,
+      "status": "pesquisar_existencia_e_notabilidade"
+    },
+    {
+      "id": "c-ffe60cba2a78755e",
+      "rotulo": "monitoramento de marca",
+      "eixo": "E14",
+      "qid": null,
+      "status": "pesquisar_existencia_e_notabilidade"
+    }
+  ],
+  "arestas": [
+    {
+      "origem": "c-ffe60cba2a78755e",
+      "relacao_local": "acompanha",
+      "destino": "c-81718139995f8cb0",
+      "fonte_id": "local",
+      "fonte": "https://dapura.ia.br/",
+      "nota": "Métrica interna registrada por consulta e ciclo.",
+      "status": "relacao_interna_documentada"
+    },
+    {
+      "origem": "c-bf91cdbe9dbeae5c",
+      "relacao_local": "mede",
+      "destino": "c-eec25076d7f4c7d7",
+      "fonte_id": "bingperf",
+      "fonte": "https://blogs.bing.com/webmaster/2026/2/Introducing-AI-Performance-in-Bing-Webmaster-Tools-Public-Preview/",
+      "nota": "Taxa operacional com denominador fixado; ferramenta Bing fornece sinais de citação.",
+      "status": "relacao_interna_documentada"
+    },
+    {
+      "origem": "c-3d119f7942924710",
+      "relacao_local": "compara",
+      "destino": "c-895a38b08f31a9eb",
+      "fonte_id": "local",
+      "fonte": "https://dapura.ia.br/",
+      "nota": "Concorrentes e método definidos antes da coleta.",
+      "status": "relacao_interna_documentada"
+    },
+    {
+      "origem": "c-fc207c03619468c2",
+      "relacao_local": "examina",
+      "destino": "c-5b219a57cbee17d8",
+      "fonte_id": "local",
+      "fonte": "https://dapura.ia.br/",
+      "nota": "Inspeção com atributos e fontes verificáveis.",
+      "status": "relacao_interna_documentada"
+    },
+    {
+      "origem": "c-f8aa37d8f9a7b0d7",
+      "relacao_local": "requer_registro_de",
+      "destino": "c-626f8b6503951a84",
+      "fonte_id": "local",
+      "fonte": "https://dapura.ia.br/",
+      "nota": "Preservar modo, data, pergunta, denominador e evidência.",
+      "status": "relacao_interna_documentada"
+    }
+  ]
+}

@@ -1,0 +1,298 @@
+{
+  "grafo": "G3",
+  "nome": "GEO e inteligência artificial generativa",
+  "versao": "2026-12-27",
+  "escopo": "representacao interna; nao afirma relacoes no Wikidata",
+  "eixos": [
+    "E03",
+    "E04",
+    "E06"
+  ],
+  "nos": [
+    {
+      "id": "c-07ad27ac41602f1c",
+      "rotulo": "modelo de linguagem de grande escala (LLM)",
+      "eixo": "E04",
+      "qid": "Q115305900",
+      "status": "qid_consultado_referencias_pendentes"
+    },
+    {
+      "id": "c-09ba08cae09c6216",
+      "rotulo": "inteligência artificial",
+      "eixo": "E04",
+      "qid": "Q11660",
+      "status": "qid_consultado_referencias_pendentes"
+    },
+    {
+      "id": "c-1469e7f45c36b462",
+      "rotulo": "agente de IA",
+      "eixo": "E04",
+      "qid": null,
+      "status": "pesquisar_existencia_e_notabilidade"
+    },
+    {
+      "id": "c-1e13a9a372414033",
+      "rotulo": "relevância",
+      "eixo": "E06",
+      "qid": null,
+      "status": "pesquisar_existencia_e_notabilidade"
+    },
+    {
+      "id": "c-21544175e90047ad",
+      "rotulo": "busca vetorial",
+      "eixo": "E06",
+      "qid": null,
+      "status": "pesquisar_existencia_e_notabilidade"
+    },
+    {
+      "id": "c-302049d75567a9b3",
+      "rotulo": "embeddings",
+      "eixo": "E06",
+      "qid": null,
+      "status": "pesquisar_existencia_e_notabilidade"
+    },
+    {
+      "id": "c-31c2b3da54d5d096",
+      "rotulo": "recuperação de informação",
+      "eixo": "E06",
+      "qid": "Q816826",
+      "status": "qid_consultado_referencias_pendentes"
+    },
+    {
+      "id": "c-32c5a0e5f5badbd6",
+      "rotulo": "recuperação aumentada por geração (RAG)",
+      "eixo": "E04",
+      "qid": "Q121362277",
+      "status": "qid_consultado_referencias_pendentes"
+    },
+    {
+      "id": "c-361b904b27614818",
+      "rotulo": "Transformer",
+      "eixo": "E04",
+      "qid": null,
+      "status": "pesquisar_existencia_e_notabilidade"
+    },
+    {
+      "id": "c-386ebc0efd04339a",
+      "rotulo": "chatbot",
+      "eixo": "E04",
+      "qid": "Q870780",
+      "status": "qid_consultado_referencias_pendentes"
+    },
+    {
+      "id": "c-3c02a06789179be1",
+      "rotulo": "busca com IA",
+      "eixo": "E03",
+      "qid": "Q143163462",
+      "status": "revisao_semantica_necessaria"
+    },
+    {
+      "id": "c-44521689927f007a",
+      "rotulo": "citação em busca generativa",
+      "eixo": "E03",
+      "qid": null,
+      "status": "pesquisar_existencia_e_notabilidade"
+    },
+    {
+      "id": "c-505bd12938815abc",
+      "rotulo": "deep learning",
+      "eixo": "E04",
+      "qid": null,
+      "status": "pesquisar_existencia_e_notabilidade"
+    },
+    {
+      "id": "c-585e2b7d1de3f53b",
+      "rotulo": "IA multimodal",
+      "eixo": "E04",
+      "qid": null,
+      "status": "pesquisar_existencia_e_notabilidade"
+    },
+    {
+      "id": "c-5c9bcde68eabf639",
+      "rotulo": "aprendizagem de máquina",
+      "eixo": "E04",
+      "qid": null,
+      "status": "pesquisar_existencia_e_notabilidade"
+    },
+    {
+      "id": "c-60965168ce762e94",
+      "rotulo": "ChatGPT",
+      "eixo": "E04",
+      "qid": "Q115564437",
+      "status": "qid_consultado_referencias_pendentes"
+    },
+    {
+      "id": "c-7122a1b090a8e075",
+      "rotulo": "filtragem de informação",
+      "eixo": "E06",
+      "qid": null,
+      "status": "pesquisar_existencia_e_notabilidade"
+    },
+    {
+      "id": "c-8099a156ce0f5609",
+      "rotulo": "processamento de linguagem natural",
+      "eixo": "E04",
+      "qid": null,
+      "status": "pesquisar_existencia_e_notabilidade"
+    },
+    {
+      "id": "c-8bb6561e31c2be64",
+      "rotulo": "Microsoft Copilot",
+      "eixo": "E04",
+      "qid": "Q116793893",
+      "status": "qid_consultado_referencias_pendentes"
+    },
+    {
+      "id": "c-9268fad5a9227549",
+      "rotulo": "mecanismos de busca generativa",
+      "eixo": "E03",
+      "qid": null,
+      "status": "pesquisar_existencia_e_notabilidade"
+    },
+    {
+      "id": "c-ab57d51c9cfdd5ad",
+      "rotulo": "Meta AI (chatbot)",
+      "eixo": "E04",
+      "qid": "Q112114913",
+      "status": "revisao_semantica_necessaria"
+    },
+    {
+      "id": "c-ac80673623c0a8c7",
+      "rotulo": "visibilidade em busca com IA",
+      "eixo": "E03",
+      "qid": "Q138646003",
+      "status": "qid_consultado_referencias_pendentes"
+    },
+    {
+      "id": "c-bd4cc098869232be",
+      "rotulo": "recuperação de documentos",
+      "eixo": "E06",
+      "qid": null,
+      "status": "pesquisar_existencia_e_notabilidade"
+    },
+    {
+      "id": "c-c02576fcc9651de5",
+      "rotulo": "reranking",
+      "eixo": "E06",
+      "qid": null,
+      "status": "pesquisar_existencia_e_notabilidade"
+    },
+    {
+      "id": "c-c46b006e79400d66",
+      "rotulo": "Gemini (chatbot)",
+      "eixo": "E04",
+      "qid": "Q116698014",
+      "status": "revisao_semantica_necessaria"
+    },
+    {
+      "id": "c-c857d09db23e6822",
+      "rotulo": "Claude",
+      "eixo": "E04",
+      "qid": "Q118876059",
+      "status": "revisao_semantica_necessaria"
+    },
+    {
+      "id": "c-ce94b59d958e0f60",
+      "rotulo": "Perplexity AI",
+      "eixo": "E04",
+      "qid": "Q124333951",
+      "status": "revisao_semantica_necessaria"
+    },
+    {
+      "id": "c-df369216f462718c",
+      "rotulo": "resposta generativa",
+      "eixo": "E03",
+      "qid": null,
+      "status": "pesquisar_existencia_e_notabilidade"
+    },
+    {
+      "id": "c-e927a53452564078",
+      "rotulo": "IA generativa",
+      "eixo": "E04",
+      "qid": null,
+      "status": "pesquisar_existencia_e_notabilidade"
+    },
+    {
+      "id": "c-e93d32190377e655",
+      "rotulo": "similaridade",
+      "eixo": "E06",
+      "qid": null,
+      "status": "pesquisar_existencia_e_notabilidade"
+    },
+    {
+      "id": "c-ee6fb3167b02cd70",
+      "rotulo": "ranking",
+      "eixo": "E06",
+      "qid": null,
+      "status": "pesquisar_existencia_e_notabilidade"
+    },
+    {
+      "id": "c-f0e5fbd465ae14ea",
+      "rotulo": "rede neural",
+      "eixo": "E04",
+      "qid": null,
+      "status": "pesquisar_existencia_e_notabilidade"
+    },
+    {
+      "id": "c-f1e3e0229c5d5e3c",
+      "rotulo": "Generative Engine Optimization (GEO)",
+      "eixo": "E03",
+      "qid": "Q134083964",
+      "status": "revisao_semantica_necessaria"
+    },
+    {
+      "id": "c-fe41616032c23490",
+      "rotulo": "extração de informação",
+      "eixo": "E06",
+      "qid": null,
+      "status": "pesquisar_existencia_e_notabilidade"
+    }
+  ],
+  "arestas": [
+    {
+      "origem": "c-f1e3e0229c5d5e3c",
+      "relacao_local": "investiga",
+      "destino": "c-ac80673623c0a8c7",
+      "fonte_id": "geo",
+      "fonte": "https://arxiv.org/abs/2311.09735",
+      "nota": "Escopo investigado no trabalho GEO, sem generalizar resultados.",
+      "status": "relacao_interna_documentada"
+    },
+    {
+      "origem": "c-32c5a0e5f5badbd6",
+      "relacao_local": "usa",
+      "destino": "c-31c2b3da54d5d096",
+      "fonte_id": "rag",
+      "fonte": "https://arxiv.org/abs/2005.11401",
+      "nota": "RAG combina recuperação externa e geração.",
+      "status": "relacao_interna_documentada"
+    },
+    {
+      "origem": "c-32c5a0e5f5badbd6",
+      "relacao_local": "combina_com",
+      "destino": "c-07ad27ac41602f1c",
+      "fonte_id": "rag",
+      "fonte": "https://arxiv.org/abs/2005.11401",
+      "nota": "Arquitetura combina memória recuperada e geração com modelos de linguagem.",
+      "status": "relacao_interna_documentada"
+    },
+    {
+      "origem": "c-bd4cc098869232be",
+      "relacao_local": "pode_usar",
+      "destino": "c-21544175e90047ad",
+      "fonte_id": "rag",
+      "fonte": "https://arxiv.org/abs/2005.11401",
+      "nota": "Exemplo de arquitetura com índice de vetores densos.",
+      "status": "relacao_interna_documentada"
+    },
+    {
+      "origem": "c-3c02a06789179be1",
+      "relacao_local": "pode_produzir",
+      "destino": "c-df369216f462718c",
+      "fonte_id": "geo",
+      "fonte": "https://arxiv.org/abs/2311.09735",
+      "nota": "A síntese depende da ferramenta e da consulta.",
+      "status": "relacao_interna_documentada"
+    }
+  ]
+}

@@ -1,0 +1,298 @@
+{
+  "grafo": "G1",
+  "nome": "Busca e SEO",
+  "versao": "2026-12-27",
+  "escopo": "representacao interna; nao afirma relacoes no Wikidata",
+  "eixos": [
+    "E01",
+    "E05",
+    "E11"
+  ],
+  "nos": [
+    {
+      "id": "c-00259914f2ff396b",
+      "rotulo": "necessidade informacional",
+      "eixo": "E05",
+      "qid": null,
+      "status": "pesquisar_existencia_e_notabilidade"
+    },
+    {
+      "id": "c-0452f5896e32f42d",
+      "rotulo": "comportamento de busca",
+      "eixo": "E05",
+      "qid": null,
+      "status": "pesquisar_existencia_e_notabilidade"
+    },
+    {
+      "id": "c-170810a6b6671e33",
+      "rotulo": "busca semântica",
+      "eixo": "E05",
+      "qid": null,
+      "status": "pesquisar_existencia_e_notabilidade"
+    },
+    {
+      "id": "c-17c0de141f26228e",
+      "rotulo": "rastreamento web",
+      "eixo": "E11",
+      "qid": null,
+      "status": "pesquisar_existencia_e_notabilidade"
+    },
+    {
+      "id": "c-1cf38f70b3223501",
+      "rotulo": "servidor web",
+      "eixo": "E11",
+      "qid": null,
+      "status": "pesquisar_existencia_e_notabilidade"
+    },
+    {
+      "id": "c-28e5ebabd9d8f6e2",
+      "rotulo": "URL",
+      "eixo": "E11",
+      "qid": null,
+      "status": "pesquisar_existencia_e_notabilidade"
+    },
+    {
+      "id": "c-2b7a0e89f51e866d",
+      "rotulo": "SEO local",
+      "eixo": "E01",
+      "qid": null,
+      "status": "pesquisar_existencia_e_notabilidade"
+    },
+    {
+      "id": "c-30f50f7fa4fa466a",
+      "rotulo": "SEO",
+      "eixo": "E01",
+      "qid": null,
+      "status": "pesquisar_existencia_e_notabilidade"
+    },
+    {
+      "id": "c-3c0398cc51b8ba28",
+      "rotulo": "URL canônica",
+      "eixo": "E11",
+      "qid": null,
+      "status": "pesquisar_existencia_e_notabilidade"
+    },
+    {
+      "id": "c-3e1943522517e813",
+      "rotulo": "HTTPS",
+      "eixo": "E11",
+      "qid": null,
+      "status": "pesquisar_existencia_e_notabilidade"
+    },
+    {
+      "id": "c-5ccaec8e8a4dde14",
+      "rotulo": "classificação",
+      "eixo": "E01",
+      "qid": null,
+      "status": "pesquisar_existencia_e_notabilidade"
+    },
+    {
+      "id": "c-6079b15de3231b23",
+      "rotulo": "resultado sem clique",
+      "eixo": "E05",
+      "qid": "Q122958273",
+      "status": "qid_consultado_referencias_pendentes"
+    },
+    {
+      "id": "c-659fd2245e1e05a8",
+      "rotulo": "expansão de consulta",
+      "eixo": "E05",
+      "qid": null,
+      "status": "pesquisar_existencia_e_notabilidade"
+    },
+    {
+      "id": "c-6b0d1c558c93b0e2",
+      "rotulo": "sitemap",
+      "eixo": "E11",
+      "qid": null,
+      "status": "pesquisar_existencia_e_notabilidade"
+    },
+    {
+      "id": "c-7313d16723a220dd",
+      "rotulo": "pesquisa de palavras-chave",
+      "eixo": "E05",
+      "qid": null,
+      "status": "pesquisar_existencia_e_notabilidade"
+    },
+    {
+      "id": "c-8011bb20c668e834",
+      "rotulo": "busca orgânica",
+      "eixo": "E01",
+      "qid": null,
+      "status": "pesquisar_existencia_e_notabilidade"
+    },
+    {
+      "id": "c-83bf064d7fe095b8",
+      "rotulo": "consulta de pesquisa",
+      "eixo": "E05",
+      "qid": null,
+      "status": "pesquisar_existencia_e_notabilidade"
+    },
+    {
+      "id": "c-870b1fc137c2af20",
+      "rotulo": "robots.txt",
+      "eixo": "E11",
+      "qid": null,
+      "status": "pesquisar_existencia_e_notabilidade"
+    },
+    {
+      "id": "c-8bd283178413394f",
+      "rotulo": "intenção de busca",
+      "eixo": "E05",
+      "qid": "Q143163465",
+      "status": "revisao_semantica_necessaria"
+    },
+    {
+      "id": "c-902988a34991b23e",
+      "rotulo": "link building",
+      "eixo": "E01",
+      "qid": null,
+      "status": "pesquisar_existencia_e_notabilidade"
+    },
+    {
+      "id": "c-95115987c25ac6ce",
+      "rotulo": "mecanismo de busca na web",
+      "eixo": "E11",
+      "qid": "Q4182287",
+      "status": "revisao_semantica_necessaria"
+    },
+    {
+      "id": "c-9799d36ebc96f00f",
+      "rotulo": "palavra-chave",
+      "eixo": "E05",
+      "qid": null,
+      "status": "pesquisar_existencia_e_notabilidade"
+    },
+    {
+      "id": "c-9e3fbabcd58659c3",
+      "rotulo": "indexação",
+      "eixo": "E01",
+      "qid": null,
+      "status": "pesquisar_existencia_e_notabilidade"
+    },
+    {
+      "id": "c-b55743cece935db4",
+      "rotulo": "indexação da web",
+      "eixo": "E11",
+      "qid": null,
+      "status": "pesquisar_existencia_e_notabilidade"
+    },
+    {
+      "id": "c-bf92a04e60b4b236",
+      "rotulo": "XML",
+      "eixo": "E11",
+      "qid": null,
+      "status": "pesquisar_existencia_e_notabilidade"
+    },
+    {
+      "id": "c-c4f036aa4144c008",
+      "rotulo": "motor de busca",
+      "eixo": "E01",
+      "qid": "Q19541",
+      "status": "revisao_semantica_necessaria"
+    },
+    {
+      "id": "c-cb148b5bf0a9ee0c",
+      "rotulo": "pesquisa de mercado",
+      "eixo": "E05",
+      "qid": null,
+      "status": "pesquisar_existencia_e_notabilidade"
+    },
+    {
+      "id": "c-d2b05feac23e0be6",
+      "rotulo": "hiperlink",
+      "eixo": "E11",
+      "qid": null,
+      "status": "pesquisar_existencia_e_notabilidade"
+    },
+    {
+      "id": "c-d39f28758953ccb7",
+      "rotulo": "search engine results page",
+      "eixo": "E01",
+      "qid": null,
+      "status": "pesquisar_existencia_e_notabilidade"
+    },
+    {
+      "id": "c-dfa535adca22c7a3",
+      "rotulo": "jornada do cliente",
+      "eixo": "E05",
+      "qid": null,
+      "status": "pesquisar_existencia_e_notabilidade"
+    },
+    {
+      "id": "c-e0603c499aae47eb",
+      "rotulo": "HTTP",
+      "eixo": "E11",
+      "qid": null,
+      "status": "pesquisar_existencia_e_notabilidade"
+    },
+    {
+      "id": "c-e5e239560bc125a2",
+      "rotulo": "HTML",
+      "eixo": "E11",
+      "qid": null,
+      "status": "pesquisar_existencia_e_notabilidade"
+    },
+    {
+      "id": "c-f1928a73191e7406",
+      "rotulo": "SEO técnico",
+      "eixo": "E01",
+      "qid": null,
+      "status": "pesquisar_existencia_e_notabilidade"
+    },
+    {
+      "id": "c-faac5d3d18c4b344",
+      "rotulo": "rastreador da web",
+      "eixo": "E11",
+      "qid": null,
+      "status": "pesquisar_existencia_e_notabilidade"
+    }
+  ],
+  "arestas": [
+    {
+      "origem": "c-faac5d3d18c4b344",
+      "relacao_local": "executa",
+      "destino": "c-17c0de141f26228e",
+      "fonte_id": "search",
+      "fonte": "https://developers.google.com/search/docs/fundamentals/how-search-works",
+      "nota": "O rastreador busca páginas para processamento.",
+      "status": "relacao_interna_documentada"
+    },
+    {
+      "origem": "c-17c0de141f26228e",
+      "relacao_local": "pode_anteceder",
+      "destino": "c-b55743cece935db4",
+      "fonte_id": "search",
+      "fonte": "https://developers.google.com/search/docs/fundamentals/how-search-works",
+      "nota": "Descoberta não garante indexação.",
+      "status": "relacao_interna_documentada"
+    },
+    {
+      "origem": "c-b55743cece935db4",
+      "relacao_local": "organiza_dados_para",
+      "destino": "c-95115987c25ac6ce",
+      "fonte_id": "search",
+      "fonte": "https://developers.google.com/search/docs/fundamentals/how-search-works",
+      "nota": "Processa e armazena informações de páginas para permitir recuperação.",
+      "status": "relacao_interna_documentada"
+    },
+    {
+      "origem": "c-c4f036aa4144c008",
+      "relacao_local": "processa",
+      "destino": "c-83bf064d7fe095b8",
+      "fonte_id": "search",
+      "fonte": "https://developers.google.com/search/docs/fundamentals/how-search-works",
+      "nota": "A consulta orienta seleção dos resultados.",
+      "status": "relacao_interna_documentada"
+    },
+    {
+      "origem": "c-30f50f7fa4fa466a",
+      "relacao_local": "atua_sobre",
+      "destino": "c-c4f036aa4144c008",
+      "fonte_id": "google_ai",
+      "fonte": "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide",
+      "nota": "Práticas de SEO favorecem descoberta e clareza, não garantem ranking.",
+      "status": "relacao_interna_documentada"
+    }
+  ]
+}

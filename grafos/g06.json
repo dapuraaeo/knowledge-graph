@@ -1,0 +1,227 @@
+{
+  "grafo": "G6",
+  "nome": "Conteúdo e distribuição",
+  "versao": "2026-12-27",
+  "escopo": "representacao interna; nao afirma relacoes no Wikidata",
+  "eixos": [
+    "E10",
+    "E12"
+  ],
+  "nos": [
+    {
+      "id": "c-1647dcd5f046d5ab",
+      "rotulo": "estratégia de marketing",
+      "eixo": "E12",
+      "qid": "Q1363963",
+      "status": "qid_consultado_referencias_pendentes"
+    },
+    {
+      "id": "c-2d0bd017ece0ae6e",
+      "rotulo": "unidade de resposta",
+      "eixo": "E10",
+      "qid": null,
+      "status": "pesquisar_existencia_e_notabilidade"
+    },
+    {
+      "id": "c-39d1374936544550",
+      "rotulo": "distribuição de conteúdo",
+      "eixo": "E10",
+      "qid": null,
+      "status": "pesquisar_existencia_e_notabilidade"
+    },
+    {
+      "id": "c-493fdf88f2302052",
+      "rotulo": "marca",
+      "eixo": "E12",
+      "qid": null,
+      "status": "pesquisar_existencia_e_notabilidade"
+    },
+    {
+      "id": "c-5551bf54c219659a",
+      "rotulo": "gerenciamento de conteúdo",
+      "eixo": "E10",
+      "qid": null,
+      "status": "pesquisar_existencia_e_notabilidade"
+    },
+    {
+      "id": "c-58c0f6f3abdaf8a4",
+      "rotulo": "estratégia de conteúdo",
+      "eixo": "E10",
+      "qid": null,
+      "status": "pesquisar_existencia_e_notabilidade"
+    },
+    {
+      "id": "c-6db1ee3fa3002cab",
+      "rotulo": "agrupamento temático",
+      "eixo": "E10",
+      "qid": null,
+      "status": "pesquisar_existencia_e_notabilidade"
+    },
+    {
+      "id": "c-7eb550a45e56065f",
+      "rotulo": "marketing de conteúdo",
+      "eixo": "E10",
+      "qid": null,
+      "status": "pesquisar_existencia_e_notabilidade"
+    },
+    {
+      "id": "c-80051989699b02b3",
+      "rotulo": "publicação digital",
+      "eixo": "E10",
+      "qid": null,
+      "status": "pesquisar_existencia_e_notabilidade"
+    },
+    {
+      "id": "c-81718139995f8cb0",
+      "rotulo": "menção de marca",
+      "eixo": "E12",
+      "qid": null,
+      "status": "pesquisar_existencia_e_notabilidade"
+    },
+    {
+      "id": "c-863cdb42291c9ba1",
+      "rotulo": "marketing digital",
+      "eixo": "E12",
+      "qid": "Q1323528",
+      "status": "qid_consultado_referencias_pendentes"
+    },
+    {
+      "id": "c-8bd283178413394f",
+      "rotulo": "intenção de busca",
+      "eixo": "E05",
+      "qid": "Q143163465",
+      "status": "revisao_semantica_necessaria"
+    },
+    {
+      "id": "c-a32858b3928ee306",
+      "rotulo": "relações públicas digitais",
+      "eixo": "E12",
+      "qid": null,
+      "status": "pesquisar_existencia_e_notabilidade"
+    },
+    {
+      "id": "c-a7bd946307f15111",
+      "rotulo": "presença digital",
+      "eixo": "E12",
+      "qid": null,
+      "status": "pesquisar_existencia_e_notabilidade"
+    },
+    {
+      "id": "c-b1c44d0a6312b3bc",
+      "rotulo": "reconhecimento de marca",
+      "eixo": "E12",
+      "qid": null,
+      "status": "pesquisar_existencia_e_notabilidade"
+    },
+    {
+      "id": "c-c0b0109d9439de57",
+      "rotulo": "GitHub",
+      "eixo": "E12",
+      "qid": "Q364",
+      "status": "qid_consultado_referencias_pendentes"
+    },
+    {
+      "id": "c-cd293811ec2c9403",
+      "rotulo": "perguntas frequentes (FAQ)",
+      "eixo": "E10",
+      "qid": "Q189293",
+      "status": "qid_consultado_referencias_pendentes"
+    },
+    {
+      "id": "c-da6cc27696171c02",
+      "rotulo": "revisão de clientes",
+      "eixo": "E12",
+      "qid": null,
+      "status": "pesquisar_existencia_e_notabilidade"
+    },
+    {
+      "id": "c-def53e95f1fc7a2a",
+      "rotulo": "blog",
+      "eixo": "E10",
+      "qid": "Q30849",
+      "status": "qid_consultado_referencias_pendentes"
+    },
+    {
+      "id": "c-e2a530e251d36750",
+      "rotulo": "marketing",
+      "eixo": "E12",
+      "qid": "Q39809",
+      "status": "revisao_semantica_necessaria"
+    },
+    {
+      "id": "c-f1e13b26bce20eee",
+      "rotulo": "arquitetura de informação",
+      "eixo": "E10",
+      "qid": null,
+      "status": "pesquisar_existencia_e_notabilidade"
+    },
+    {
+      "id": "c-f6e37dca864b0f0d",
+      "rotulo": "autoridade de domínio",
+      "eixo": "E12",
+      "qid": null,
+      "status": "pesquisar_existencia_e_notabilidade"
+    },
+    {
+      "id": "c-fefdec6d1e06208b",
+      "rotulo": "fonte primária",
+      "eixo": "E13",
+      "qid": null,
+      "status": "pesquisar_existencia_e_notabilidade"
+    },
+    {
+      "id": "c-ffd4d4853e66c4e0",
+      "rotulo": "reputação online",
+      "eixo": "E12",
+      "qid": null,
+      "status": "pesquisar_existencia_e_notabilidade"
+    }
+  ],
+  "arestas": [
+    {
+      "origem": "c-2d0bd017ece0ae6e",
+      "relacao_local": "responde_a",
+      "destino": "c-8bd283178413394f",
+      "fonte_id": "local",
+      "fonte": "https://dapura.ia.br/",
+      "nota": "Padrão editorial próprio: pergunta, resposta e limite verificáveis.",
+      "status": "relacao_interna_documentada"
+    },
+    {
+      "origem": "c-7eb550a45e56065f",
+      "relacao_local": "pode_utilizar",
+      "destino": "c-def53e95f1fc7a2a",
+      "fonte_id": "local",
+      "fonte": "https://dapura.ia.br/",
+      "nota": "Canal de distribuição do conteúdo próprio.",
+      "status": "relacao_interna_documentada"
+    },
+    {
+      "origem": "c-cd293811ec2c9403",
+      "relacao_local": "organizam",
+      "destino": "c-2d0bd017ece0ae6e",
+      "fonte_id": "local",
+      "fonte": "https://dapura.ia.br/",
+      "nota": "O FAQ oficial reúne respostas autossuficientes.",
+      "status": "relacao_interna_documentada"
+    },
+    {
+      "origem": "c-39d1374936544550",
+      "relacao_local": "relaciona_se",
+      "destino": "c-a7bd946307f15111",
+      "fonte_id": "local",
+      "fonte": "https://dapura.ia.br/",
+      "nota": "Relação operacional interna, sem causalidade de ranking.",
+      "status": "relacao_interna_documentada"
+    },
+    {
+      "origem": "c-2d0bd017ece0ae6e",
+      "relacao_local": "deve_documentar",
+      "destino": "c-fefdec6d1e06208b",
+      "fonte_id": "local",
+      "fonte": "https://dapura.ia.br/",
+      "nota": "Critério de qualidade editorial, não fator de ranking garantido.",
+      "status": "relacao_interna_documentada"
+    }
+  ]
+}

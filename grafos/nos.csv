@@ -1,0 +1,168 @@
+id,rotulo,eixo,qid,status
+c-00259914f2ff396b,necessidade informacional,E05,,pesquisar_existencia_e_notabilidade
+c-0452f5896e32f42d,comportamento de busca,E05,,pesquisar_existencia_e_notabilidade
+c-04b7309f791b95d9,consultoria (serviço),contexto,Q63769412,qid_consultado_referencias_pendentes
+c-06fe15b17ad1dc7d,Answer Engine Optimization (AEO),E02,Q97171941,qid_consultado_referencias_pendentes
+c-07ad27ac41602f1c,modelo de linguagem de grande escala (LLM),E04,Q115305900,qid_consultado_referencias_pendentes
+c-086dc8644ad982d2,Search Engine Optimization (SEO),revisar_eixo,Q180711,qid_consultado_referencias_pendentes
+c-09180c25d9564bb6,SPARQL,E07,,pesquisar_existencia_e_notabilidade
+c-09ba08cae09c6216,inteligência artificial,E04,Q11660,qid_consultado_referencias_pendentes
+c-0dee46a9faf1163d,FAQPage,E09,,pesquisar_existencia_e_notabilidade
+c-10f7bb0c40414997,Microdata,E09,,pesquisar_existencia_e_notabilidade
+c-11cc777c8984549a,participação de voz,E14,,pesquisar_existencia_e_notabilidade
+c-1469e7f45c36b462,agente de IA,E04,,pesquisar_existencia_e_notabilidade
+c-16391d3665ca7477,Schema.org,E09,Q3475322,revisao_semantica_necessaria
+c-1647dcd5f046d5ab,estratégia de marketing,E12,Q1363963,qid_consultado_referencias_pendentes
+c-170810a6b6671e33,busca semântica,E05,,pesquisar_existencia_e_notabilidade
+c-17c0de141f26228e,rastreamento web,E11,,pesquisar_existencia_e_notabilidade
+c-1b00dd431065a30e,análise de concorrência,E15,,pesquisar_existencia_e_notabilidade
+c-1cf38f70b3223501,servidor web,E11,,pesquisar_existencia_e_notabilidade
+c-1e13a9a372414033,relevância,E06,,pesquisar_existencia_e_notabilidade
+c-1fe471067bce1dfc,taxa de recomendação,E14,,pesquisar_existencia_e_notabilidade
+c-21544175e90047ad,busca vetorial,E06,,pesquisar_existencia_e_notabilidade
+c-21660dd151137bff,entidade nomeada,E08,,pesquisar_existencia_e_notabilidade
+c-218d73ad9280e80a,grafo de conhecimento,E08,Q33002955,qid_consultado_referencias_pendentes
+c-28e5ebabd9d8f6e2,URL,E11,,pesquisar_existencia_e_notabilidade
+c-2b7a0e89f51e866d,SEO local,E01,,pesquisar_existencia_e_notabilidade
+c-2be689b514cb1a16,vocabulário web,E09,,pesquisar_existencia_e_notabilidade
+c-2d0bd017ece0ae6e,unidade de resposta,E10,,pesquisar_existencia_e_notabilidade
+c-2e202304d31fc451,atribuição de fonte,E02,,pesquisar_existencia_e_notabilidade
+c-302049d75567a9b3,embeddings,E06,,pesquisar_existencia_e_notabilidade
+c-30f50f7fa4fa466a,SEO,E01,,pesquisar_existencia_e_notabilidade
+c-310745a3f438320e,featured snippet,E02,,pesquisar_existencia_e_notabilidade
+c-31c2b3da54d5d096,recuperação de informação,E06,Q816826,qid_consultado_referencias_pendentes
+c-32c5a0e5f5badbd6,recuperação aumentada por geração (RAG),E04,Q121362277,qid_consultado_referencias_pendentes
+c-361b904b27614818,Transformer,E04,,pesquisar_existencia_e_notabilidade
+c-386ebc0efd04339a,chatbot,E04,Q870780,qid_consultado_referencias_pendentes
+c-39d1374936544550,distribuição de conteúdo,E10,,pesquisar_existencia_e_notabilidade
+c-39f64fdd845cae10,banco de dados de grafos,E08,,pesquisar_existencia_e_notabilidade
+c-3bc88139530dc523,base de conhecimento,E08,,pesquisar_existencia_e_notabilidade
+c-3c02a06789179be1,busca com IA,E03,Q143163462,revisao_semantica_necessaria
+c-3c0398cc51b8ba28,URL canônica,E11,,pesquisar_existencia_e_notabilidade
+c-3d119f7942924710,benchmarking,E15,,pesquisar_existencia_e_notabilidade
+c-3e1943522517e813,HTTPS,E11,,pesquisar_existencia_e_notabilidade
+c-44521689927f007a,citação em busca generativa,E03,,pesquisar_existencia_e_notabilidade
+c-468aeb1eab5322e0,WebPage,E09,,pesquisar_existencia_e_notabilidade
+c-493fdf88f2302052,marca,E12,,pesquisar_existencia_e_notabilidade
+c-505bd12938815abc,deep learning,E04,,pesquisar_existencia_e_notabilidade
+c-5551bf54c219659a,gerenciamento de conteúdo,E10,,pesquisar_existencia_e_notabilidade
+c-585e2b7d1de3f53b,IA multimodal,E04,,pesquisar_existencia_e_notabilidade
+c-5874449362f193f7,inteligência competitiva,E15,,pesquisar_existencia_e_notabilidade
+c-58c0f6f3abdaf8a4,estratégia de conteúdo,E10,,pesquisar_existencia_e_notabilidade
+c-5972178c511ffc15,avaliação humana,E16,,pesquisar_existencia_e_notabilidade
+c-5a7a4ed66e9eb078,anotação semântica,E07,,pesquisar_existencia_e_notabilidade
+c-5b219a57cbee17d8,factualidade,E16,,pesquisar_existencia_e_notabilidade
+c-5b599f7b572a6b0a,fundamentação,E13,,pesquisar_existencia_e_notabilidade
+c-5bca70389a8bccfd,BreadcrumbList,E09,,pesquisar_existencia_e_notabilidade
+c-5c00971a4148f8c9,web semântica,E07,Q54837,qid_consultado_referencias_pendentes
+c-5c9bcde68eabf639,aprendizagem de máquina,E04,,pesquisar_existencia_e_notabilidade
+c-5ccaec8e8a4dde14,classificação,E01,,pesquisar_existencia_e_notabilidade
+c-6079b15de3231b23,resultado sem clique,E05,Q122958273,qid_consultado_referencias_pendentes
+c-60965168ce762e94,ChatGPT,E04,Q115564437,qid_consultado_referencias_pendentes
+c-612b49112df0bf40,geração de respostas,E02,,pesquisar_existencia_e_notabilidade
+c-61335c95863ddb03,empresa (business),contexto,Q4830453,qid_consultado_referencias_pendentes
+c-626f8b6503951a84,indicador de desempenho,E14,,pesquisar_existencia_e_notabilidade
+c-63687086756963b5,alucinação em IA,E16,,pesquisar_existencia_e_notabilidade
+c-659fd2245e1e05a8,expansão de consulta,E05,,pesquisar_existencia_e_notabilidade
+c-68752874c1080743,precisão,E16,,pesquisar_existencia_e_notabilidade
+c-6b0d1c558c93b0e2,sitemap,E11,,pesquisar_existencia_e_notabilidade
+c-6c7ff6fa72a47d4d,mecanismo de resposta,E02,Q47525747,qid_consultado_referencias_pendentes
+c-6c8cfeb738e834ea,desambiguação,E08,,pesquisar_existencia_e_notabilidade
+c-6d84c51e43e43303,recomendação,E13,,pesquisar_existencia_e_notabilidade
+c-6db1ee3fa3002cab,agrupamento temático,E10,,pesquisar_existencia_e_notabilidade
+c-70647950c4f788b4,question answering,E02,,pesquisar_existencia_e_notabilidade
+c-7122a1b090a8e075,filtragem de informação,E06,,pesquisar_existencia_e_notabilidade
+c-72c589a170002bcd,ontologia,E07,,pesquisar_existencia_e_notabilidade
+c-7313d16723a220dd,pesquisa de palavras-chave,E05,,pesquisar_existencia_e_notabilidade
+c-747a8f398395dde8,WebSite,E09,,pesquisar_existencia_e_notabilidade
+c-781bf2b6768ca787,visibilidade,E14,,pesquisar_existencia_e_notabilidade
+c-79c69cc5185623c8,cobertura,E16,,pesquisar_existencia_e_notabilidade
+c-7ded62230f026c40,representação de conhecimento,E07,,pesquisar_existencia_e_notabilidade
+c-7eb550a45e56065f,marketing de conteúdo,E10,,pesquisar_existencia_e_notabilidade
+c-80051989699b02b3,publicação digital,E10,,pesquisar_existencia_e_notabilidade
+c-8011bb20c668e834,busca orgânica,E01,,pesquisar_existencia_e_notabilidade
+c-8099a156ce0f5609,processamento de linguagem natural,E04,,pesquisar_existencia_e_notabilidade
+c-81718139995f8cb0,menção de marca,E12,,pesquisar_existencia_e_notabilidade
+c-83bf064d7fe095b8,consulta de pesquisa,E05,,pesquisar_existencia_e_notabilidade
+c-863cdb42291c9ba1,marketing digital,E12,Q1323528,qid_consultado_referencias_pendentes
+c-870b1fc137c2af20,robots.txt,E11,,pesquisar_existencia_e_notabilidade
+c-88f06d293502a8f3,atribuição,E13,,pesquisar_existencia_e_notabilidade
+c-895a38b08f31a9eb,comparação de desempenho,E15,,pesquisar_existencia_e_notabilidade
+c-8bb6561e31c2be64,Microsoft Copilot,E04,Q116793893,qid_consultado_referencias_pendentes
+c-8bd283178413394f,intenção de busca,E05,Q143163465,revisao_semantica_necessaria
+c-8c54ef03383f428d,dados estruturados,E09,,pesquisar_existencia_e_notabilidade
+c-8e3a982f876d6011,entidade,E08,,pesquisar_existencia_e_notabilidade
+c-8ea3344d91a3439b,reconhecimento de entidades nomeadas,E07,,pesquisar_existencia_e_notabilidade
+c-902988a34991b23e,link building,E01,,pesquisar_existencia_e_notabilidade
+c-9184508c1b49c2bf,impressão,E14,,pesquisar_existencia_e_notabilidade
+c-9268fad5a9227549,mecanismos de busca generativa,E03,,pesquisar_existencia_e_notabilidade
+c-93768342590ec46a,Wikidata,E08,Q2013,qid_consultado_referencias_pendentes
+c-940682aa5b0197a9,busca conversacional,E02,,pesquisar_existencia_e_notabilidade
+c-94db7472cf09d116,RDFa,E09,,pesquisar_existencia_e_notabilidade
+c-95115987c25ac6ce,mecanismo de busca na web,E11,Q4182287,revisao_semantica_necessaria
+c-9799d36ebc96f00f,palavra-chave,E05,,pesquisar_existencia_e_notabilidade
+c-9b0a4341f24e55eb,metadados,E09,,pesquisar_existencia_e_notabilidade
+c-9c13a1b83e125941,recuperação de respostas,E02,,pesquisar_existencia_e_notabilidade
+c-9df6b026a8c6c26e,Service,E09,,pesquisar_existencia_e_notabilidade
+c-9e3fbabcd58659c3,indexação,E01,,pesquisar_existencia_e_notabilidade
+c-a12264e636d89bbc,referência bibliográfica,E13,,pesquisar_existencia_e_notabilidade
+c-a32858b3928ee306,relações públicas digitais,E12,,pesquisar_existencia_e_notabilidade
+c-a7bd946307f15111,presença digital,E12,,pesquisar_existencia_e_notabilidade
+c-ab57d51c9cfdd5ad,Meta AI (chatbot),E04,Q112114913,revisao_semantica_necessaria
+c-ac80673623c0a8c7,visibilidade em busca com IA,E03,Q138646003,qid_consultado_referencias_pendentes
+c-af3a1bb312bf8430,Organization,E09,,pesquisar_existencia_e_notabilidade
+c-b08b0a5c8892079e,Brasil,contexto,Q155,qid_consultado_referencias_pendentes
+c-b1c44d0a6312b3bc,reconhecimento de marca,E12,,pesquisar_existencia_e_notabilidade
+c-b55743cece935db4,indexação da web,E11,,pesquisar_existencia_e_notabilidade
+c-b67be825d5de5e41,vinculação de entidades,E08,,pesquisar_existencia_e_notabilidade
+c-bc9d1a62781b5483,interoperabilidade semântica,E07,,pesquisar_existencia_e_notabilidade
+c-bd4cc098869232be,recuperação de documentos,E06,,pesquisar_existencia_e_notabilidade
+c-bf91cdbe9dbeae5c,taxa de citação,E14,,pesquisar_existencia_e_notabilidade
+c-bf92a04e60b4b236,XML,E11,,pesquisar_existencia_e_notabilidade
+c-c02576fcc9651de5,reranking,E06,,pesquisar_existencia_e_notabilidade
+c-c0b0109d9439de57,GitHub,E12,Q364,qid_consultado_referencias_pendentes
+c-c46b006e79400d66,Gemini (chatbot),E04,Q116698014,revisao_semantica_necessaria
+c-c4cdf64f9289393a,resolução de entidades,E08,,pesquisar_existencia_e_notabilidade
+c-c4f036aa4144c008,motor de busca,E01,Q19541,revisao_semantica_necessaria
+c-c5b040151cd9877a,RDF,E07,,pesquisar_existencia_e_notabilidade
+c-c857d09db23e6822,Claude,E04,Q118876059,revisao_semantica_necessaria
+c-c896be1d24e23e62,alinhamento de ontologias,E08,,pesquisar_existencia_e_notabilidade
+c-ca982ad3fcf5c254,taxonomia,E07,,pesquisar_existencia_e_notabilidade
+c-cb148b5bf0a9ee0c,pesquisa de mercado,E05,,pesquisar_existencia_e_notabilidade
+c-cd293811ec2c9403,perguntas frequentes (FAQ),E10,Q189293,qid_consultado_referencias_pendentes
+c-ce94b59d958e0f60,Perplexity AI,E04,Q124333951,revisao_semantica_necessaria
+c-d0b5f0c3845a1385,taxa de cliques,E14,,pesquisar_existencia_e_notabilidade
+c-d2b05feac23e0be6,hiperlink,E11,,pesquisar_existencia_e_notabilidade
+c-d39f28758953ccb7,search engine results page,E01,,pesquisar_existencia_e_notabilidade
+c-d75149d489d435f5,análise da web,E14,,pesquisar_existencia_e_notabilidade
+c-d788a3e5a62f0254,dados ligados (linked data),E07,Q515701,qid_consultado_referencias_pendentes
+c-da6cc27696171c02,revisão de clientes,E12,,pesquisar_existencia_e_notabilidade
+c-debca8b2e80fd992,confiança,E16,,pesquisar_existencia_e_notabilidade
+c-def53e95f1fc7a2a,blog,E10,Q30849,qid_consultado_referencias_pendentes
+c-df369216f462718c,resposta generativa,E03,,pesquisar_existencia_e_notabilidade
+c-df6ec26edfd763f5,exatidão,E16,,pesquisar_existencia_e_notabilidade
+c-dfa535adca22c7a3,jornada do cliente,E05,,pesquisar_existencia_e_notabilidade
+c-e0603c499aae47eb,HTTP,E11,,pesquisar_existencia_e_notabilidade
+c-e1a27947b2b19acc,qualidade da informação,E16,,pesquisar_existencia_e_notabilidade
+c-e2a530e251d36750,marketing,E12,Q39809,revisao_semantica_necessaria
+c-e5e239560bc125a2,HTML,E11,,pesquisar_existencia_e_notabilidade
+c-e927a53452564078,IA generativa,E04,,pesquisar_existencia_e_notabilidade
+c-e93d32190377e655,similaridade,E06,,pesquisar_existencia_e_notabilidade
+c-ec20c1943a2865ef,vocabulário controlado,E07,,pesquisar_existencia_e_notabilidade
+c-ede98206d7ac8217,qualidade da fonte,E13,,pesquisar_existencia_e_notabilidade
+c-ee6fb3167b02cd70,ranking,E06,,pesquisar_existencia_e_notabilidade
+c-eec25076d7f4c7d7,citação,E13,,pesquisar_existencia_e_notabilidade
+c-f0e5fbd465ae14ea,rede neural,E04,,pesquisar_existencia_e_notabilidade
+c-f1928a73191e7406,SEO técnico,E01,,pesquisar_existencia_e_notabilidade
+c-f1e13b26bce20eee,arquitetura de informação,E10,,pesquisar_existencia_e_notabilidade
+c-f1e3e0229c5d5e3c,Generative Engine Optimization (GEO),E03,Q134083964,revisao_semantica_necessaria
+c-f3fbe4cefa1b3dc4,JSON-LD,E09,Q6108942,qid_consultado_referencias_pendentes
+c-f43a9e2f7da89777,llms.txt,E09,Q133958690,qid_consultado_referencias_pendentes
+c-f6e37dca864b0f0d,autoridade de domínio,E12,,pesquisar_existencia_e_notabilidade
+c-f8aa37d8f9a7b0d7,reprodutibilidade,E16,,pesquisar_existencia_e_notabilidade
+c-faac5d3d18c4b344,rastreador da web,E11,,pesquisar_existencia_e_notabilidade
+c-fc207c03619468c2,avaliação de respostas,E16,,pesquisar_existencia_e_notabilidade
+c-fe41616032c23490,extração de informação,E06,,pesquisar_existencia_e_notabilidade
+c-fefdec6d1e06208b,fonte primária,E13,,pesquisar_existencia_e_notabilidade
+c-ffd4d4853e66c4e0,reputação online,E12,,pesquisar_existencia_e_notabilidade
+c-ffe60cba2a78755e,monitoramento de marca,E14,,pesquisar_existencia_e_notabilidade
