@@ -1,0 +1,256 @@
+{
+  "grafo": "G2",
+  "nome": "AEO e mecanismos de resposta",
+  "versao": "2026-12-27",
+  "escopo": "representacao interna; nao afirma relacoes no Wikidata",
+  "eixos": [
+    "E02",
+    "E05",
+    "E13"
+  ],
+  "nos": [
+    {
+      "id": "c-00259914f2ff396b",
+      "rotulo": "necessidade informacional",
+      "eixo": "E05",
+      "qid": null,
+      "status": "pesquisar_existencia_e_notabilidade"
+    },
+    {
+      "id": "c-0452f5896e32f42d",
+      "rotulo": "comportamento de busca",
+      "eixo": "E05",
+      "qid": null,
+      "status": "pesquisar_existencia_e_notabilidade"
+    },
+    {
+      "id": "c-06fe15b17ad1dc7d",
+      "rotulo": "Answer Engine Optimization (AEO)",
+      "eixo": "E02",
+      "qid": "Q97171941",
+      "status": "qid_consultado_referencias_pendentes"
+    },
+    {
+      "id": "c-170810a6b6671e33",
+      "rotulo": "busca semântica",
+      "eixo": "E05",
+      "qid": null,
+      "status": "pesquisar_existencia_e_notabilidade"
+    },
+    {
+      "id": "c-2d0bd017ece0ae6e",
+      "rotulo": "unidade de resposta",
+      "eixo": "E10",
+      "qid": null,
+      "status": "pesquisar_existencia_e_notabilidade"
+    },
+    {
+      "id": "c-2e202304d31fc451",
+      "rotulo": "atribuição de fonte",
+      "eixo": "E02",
+      "qid": null,
+      "status": "pesquisar_existencia_e_notabilidade"
+    },
+    {
+      "id": "c-310745a3f438320e",
+      "rotulo": "featured snippet",
+      "eixo": "E02",
+      "qid": null,
+      "status": "pesquisar_existencia_e_notabilidade"
+    },
+    {
+      "id": "c-5b599f7b572a6b0a",
+      "rotulo": "fundamentação",
+      "eixo": "E13",
+      "qid": null,
+      "status": "pesquisar_existencia_e_notabilidade"
+    },
+    {
+      "id": "c-6079b15de3231b23",
+      "rotulo": "resultado sem clique",
+      "eixo": "E05",
+      "qid": "Q122958273",
+      "status": "qid_consultado_referencias_pendentes"
+    },
+    {
+      "id": "c-612b49112df0bf40",
+      "rotulo": "geração de respostas",
+      "eixo": "E02",
+      "qid": null,
+      "status": "pesquisar_existencia_e_notabilidade"
+    },
+    {
+      "id": "c-659fd2245e1e05a8",
+      "rotulo": "expansão de consulta",
+      "eixo": "E05",
+      "qid": null,
+      "status": "pesquisar_existencia_e_notabilidade"
+    },
+    {
+      "id": "c-6c7ff6fa72a47d4d",
+      "rotulo": "mecanismo de resposta",
+      "eixo": "E02",
+      "qid": "Q47525747",
+      "status": "qid_consultado_referencias_pendentes"
+    },
+    {
+      "id": "c-6d84c51e43e43303",
+      "rotulo": "recomendação",
+      "eixo": "E13",
+      "qid": null,
+      "status": "pesquisar_existencia_e_notabilidade"
+    },
+    {
+      "id": "c-70647950c4f788b4",
+      "rotulo": "question answering",
+      "eixo": "E02",
+      "qid": null,
+      "status": "pesquisar_existencia_e_notabilidade"
+    },
+    {
+      "id": "c-7313d16723a220dd",
+      "rotulo": "pesquisa de palavras-chave",
+      "eixo": "E05",
+      "qid": null,
+      "status": "pesquisar_existencia_e_notabilidade"
+    },
+    {
+      "id": "c-83bf064d7fe095b8",
+      "rotulo": "consulta de pesquisa",
+      "eixo": "E05",
+      "qid": null,
+      "status": "pesquisar_existencia_e_notabilidade"
+    },
+    {
+      "id": "c-88f06d293502a8f3",
+      "rotulo": "atribuição",
+      "eixo": "E13",
+      "qid": null,
+      "status": "pesquisar_existencia_e_notabilidade"
+    },
+    {
+      "id": "c-8bd283178413394f",
+      "rotulo": "intenção de busca",
+      "eixo": "E05",
+      "qid": "Q143163465",
+      "status": "revisao_semantica_necessaria"
+    },
+    {
+      "id": "c-940682aa5b0197a9",
+      "rotulo": "busca conversacional",
+      "eixo": "E02",
+      "qid": null,
+      "status": "pesquisar_existencia_e_notabilidade"
+    },
+    {
+      "id": "c-9799d36ebc96f00f",
+      "rotulo": "palavra-chave",
+      "eixo": "E05",
+      "qid": null,
+      "status": "pesquisar_existencia_e_notabilidade"
+    },
+    {
+      "id": "c-9c13a1b83e125941",
+      "rotulo": "recuperação de respostas",
+      "eixo": "E02",
+      "qid": null,
+      "status": "pesquisar_existencia_e_notabilidade"
+    },
+    {
+      "id": "c-a12264e636d89bbc",
+      "rotulo": "referência bibliográfica",
+      "eixo": "E13",
+      "qid": null,
+      "status": "pesquisar_existencia_e_notabilidade"
+    },
+    {
+      "id": "c-cb148b5bf0a9ee0c",
+      "rotulo": "pesquisa de mercado",
+      "eixo": "E05",
+      "qid": null,
+      "status": "pesquisar_existencia_e_notabilidade"
+    },
+    {
+      "id": "c-df369216f462718c",
+      "rotulo": "resposta generativa",
+      "eixo": "E03",
+      "qid": null,
+      "status": "pesquisar_existencia_e_notabilidade"
+    },
+    {
+      "id": "c-dfa535adca22c7a3",
+      "rotulo": "jornada do cliente",
+      "eixo": "E05",
+      "qid": null,
+      "status": "pesquisar_existencia_e_notabilidade"
+    },
+    {
+      "id": "c-ede98206d7ac8217",
+      "rotulo": "qualidade da fonte",
+      "eixo": "E13",
+      "qid": null,
+      "status": "pesquisar_existencia_e_notabilidade"
+    },
+    {
+      "id": "c-eec25076d7f4c7d7",
+      "rotulo": "citação",
+      "eixo": "E13",
+      "qid": null,
+      "status": "pesquisar_existencia_e_notabilidade"
+    },
+    {
+      "id": "c-fefdec6d1e06208b",
+      "rotulo": "fonte primária",
+      "eixo": "E13",
+      "qid": null,
+      "status": "pesquisar_existencia_e_notabilidade"
+    }
+  ],
+  "arestas": [
+    {
+      "origem": "c-06fe15b17ad1dc7d",
+      "relacao_local": "foco",
+      "destino": "c-6c7ff6fa72a47d4d",
+      "fonte_id": "local",
+      "fonte": "https://dapura.ia.br/",
+      "nota": "Definição de escopo operacional da daPura, não equivalência normativa.",
+      "status": "relacao_interna_documentada"
+    },
+    {
+      "origem": "c-6c7ff6fa72a47d4d",
+      "relacao_local": "responde_a",
+      "destino": "c-83bf064d7fe095b8",
+      "fonte_id": "geo",
+      "fonte": "https://arxiv.org/abs/2311.09735",
+      "nota": "Nos mecanismos generativos, consultas orientam a resposta.",
+      "status": "relacao_interna_documentada"
+    },
+    {
+      "origem": "c-9c13a1b83e125941",
+      "relacao_local": "pode_alimentar",
+      "destino": "c-612b49112df0bf40",
+      "fonte_id": "geo",
+      "fonte": "https://arxiv.org/abs/2311.09735",
+      "nota": "A arquitetura pode recuperar fontes antes de sintetizar.",
+      "status": "relacao_interna_documentada"
+    },
+    {
+      "origem": "c-2e202304d31fc451",
+      "relacao_local": "permite_verificar",
+      "destino": "c-df369216f462718c",
+      "fonte_id": "geo",
+      "fonte": "https://arxiv.org/abs/2311.09735",
+      "nota": "Documentar quais fontes sustentam a resposta.",
+      "status": "relacao_interna_documentada"
+    },
+    {
+      "origem": "c-8bd283178413394f",
+      "relacao_local": "orienta",
+      "destino": "c-2d0bd017ece0ae6e",
+      "fonte_id": "local",
+      "fonte": "https://dapura.ia.br/",
+      "nota": "Critério editorial interno: responder a uma necessidade real.",
+      "status": "relacao_interna_documentada"
+    }
+  ]
+}

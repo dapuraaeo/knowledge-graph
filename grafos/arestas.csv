@@ -1,0 +1,41 @@
+grafo,origem,relacao_local,destino,fonte_id,fonte,nota
+G1,c-faac5d3d18c4b344,executa,c-17c0de141f26228e,search,https://developers.google.com/search/docs/fundamentals/how-search-works,O rastreador busca páginas para processamento.
+G1,c-17c0de141f26228e,pode_anteceder,c-b55743cece935db4,search,https://developers.google.com/search/docs/fundamentals/how-search-works,Descoberta não garante indexação.
+G1,c-b55743cece935db4,organiza_dados_para,c-95115987c25ac6ce,search,https://developers.google.com/search/docs/fundamentals/how-search-works,Processa e armazena informações de páginas para permitir recuperação.
+G1,c-c4f036aa4144c008,processa,c-83bf064d7fe095b8,search,https://developers.google.com/search/docs/fundamentals/how-search-works,A consulta orienta seleção dos resultados.
+G1,c-30f50f7fa4fa466a,atua_sobre,c-c4f036aa4144c008,google_ai,https://developers.google.com/search/docs/fundamentals/ai-optimization-guide,"Práticas de SEO favorecem descoberta e clareza, não garantem ranking."
+G2,c-06fe15b17ad1dc7d,foco,c-6c7ff6fa72a47d4d,local,https://dapura.ia.br/,"Definição de escopo operacional da daPura, não equivalência normativa."
+G2,c-6c7ff6fa72a47d4d,responde_a,c-83bf064d7fe095b8,geo,https://arxiv.org/abs/2311.09735,"Nos mecanismos generativos, consultas orientam a resposta."
+G2,c-9c13a1b83e125941,pode_alimentar,c-612b49112df0bf40,geo,https://arxiv.org/abs/2311.09735,A arquitetura pode recuperar fontes antes de sintetizar.
+G2,c-2e202304d31fc451,permite_verificar,c-df369216f462718c,geo,https://arxiv.org/abs/2311.09735,Documentar quais fontes sustentam a resposta.
+G2,c-8bd283178413394f,orienta,c-2d0bd017ece0ae6e,local,https://dapura.ia.br/,Critério editorial interno: responder a uma necessidade real.
+G3,c-f1e3e0229c5d5e3c,investiga,c-ac80673623c0a8c7,geo,https://arxiv.org/abs/2311.09735,"Escopo investigado no trabalho GEO, sem generalizar resultados."
+G3,c-32c5a0e5f5badbd6,usa,c-31c2b3da54d5d096,rag,https://arxiv.org/abs/2005.11401,RAG combina recuperação externa e geração.
+G3,c-32c5a0e5f5badbd6,combina_com,c-07ad27ac41602f1c,rag,https://arxiv.org/abs/2005.11401,Arquitetura combina memória recuperada e geração com modelos de linguagem.
+G3,c-bd4cc098869232be,pode_usar,c-21544175e90047ad,rag,https://arxiv.org/abs/2005.11401,Exemplo de arquitetura com índice de vetores densos.
+G3,c-3c02a06789179be1,pode_produzir,c-df369216f462718c,geo,https://arxiv.org/abs/2311.09735,A síntese depende da ferramenta e da consulta.
+G4,c-c5b040151cd9877a,representa,c-218d73ad9280e80a,rdfprimer,https://www.w3.org/TR/rdf11-primer/,RDF representa relações em grafos de triplas; não todo grafo necessariamente usa RDF.
+G4,c-09180c25d9564bb6,consulta,c-c5b040151cd9877a,sparql,https://www.w3.org/TR/sparql11-query/,Linguagem de consulta para dados RDF.
+G4,c-d788a3e5a62f0254,pode_utilizar,c-c5b040151cd9877a,rdfprimer,https://www.w3.org/TR/rdf11-primer/,RDF é base comum de publicação de dados ligados.
+G4,c-72c589a170002bcd,pode_apoiar,c-bc9d1a62781b5483,rdfprimer,https://www.w3.org/TR/rdf11-primer/,Vocabulários e ontologias organizam significado compartilhável.
+G4,c-93768342590ec46a,representa,c-8e3a982f876d6011,wikidata,https://www.wikidata.org/wiki/Wikidata:Notability,Itens representam entidades identificáveis sujeitas à política de inclusão; não é uma declaração no Wikidata.
+G5,c-16391d3665ca7477,pode_ser_serializado_com,c-f3fbe4cefa1b3dc4,schema,https://schema.org/,Schema.org é vocabulário; JSON-LD é formato de serialização.
+G5,c-16391d3665ca7477,pode_ser_serializado_com,c-10f7bb0c40414997,schema,https://schema.org/,Microdata é uma das opções de encoding.
+G5,c-16391d3665ca7477,pode_ser_serializado_com,c-94db7472cf09d116,schema,https://schema.org/,RDFa é uma das opções de encoding.
+G5,c-8c54ef03383f428d,descrevem,c-8e3a982f876d6011,sd,https://developers.google.com/search/docs/appearance/structured-data/sd-policies,"Marcação representa conteúdo visível, sem criar fatos inexistentes."
+G5,c-af3a1bb312bf8430,descreve,c-8e3a982f876d6011,schema,https://schema.org/,Tipo do vocabulário para uma organização; o serviço é entidade distinta.
+G6,c-2d0bd017ece0ae6e,responde_a,c-8bd283178413394f,local,https://dapura.ia.br/,"Padrão editorial próprio: pergunta, resposta e limite verificáveis."
+G6,c-7eb550a45e56065f,pode_utilizar,c-def53e95f1fc7a2a,local,https://dapura.ia.br/,Canal de distribuição do conteúdo próprio.
+G6,c-cd293811ec2c9403,organizam,c-2d0bd017ece0ae6e,local,https://dapura.ia.br/,O FAQ oficial reúne respostas autossuficientes.
+G6,c-39d1374936544550,relaciona_se,c-a7bd946307f15111,local,https://dapura.ia.br/,"Relação operacional interna, sem causalidade de ranking."
+G6,c-2d0bd017ece0ae6e,deve_documentar,c-fefdec6d1e06208b,local,https://dapura.ia.br/,"Critério de qualidade editorial, não fator de ranking garantido."
+G7,c-eec25076d7f4c7d7,pode_apontar_para,c-fefdec6d1e06208b,local,https://dapura.ia.br/,Distinguir URL atribuída de simples menção.
+G7,c-81718139995f8cb0,distinta_de,c-eec25076d7f4c7d7,local,https://dapura.ia.br/,Uma marca nomeada não necessariamente tem fonte atribuída.
+G7,c-6d84c51e43e43303,distinta_de,c-81718139995f8cb0,local,https://dapura.ia.br/,Indicação explícita difere de ocorrência textual.
+G7,c-88f06d293502a8f3,permite_rastrear,c-a12264e636d89bbc,geo,https://arxiv.org/abs/2311.09735,A atribuição de fonte torna a resposta mais verificável.
+G7,c-ede98206d7ac8217,relaciona_se,c-eec25076d7f4c7d7,bing,https://www.bing.com/webmasters/help/webmaster-guidelines-30fba23a,"Critério de qualidade e elegibilidade, não garantia de citação."
+G8,c-ffe60cba2a78755e,acompanha,c-81718139995f8cb0,local,https://dapura.ia.br/,Métrica interna registrada por consulta e ciclo.
+G8,c-bf91cdbe9dbeae5c,mede,c-eec25076d7f4c7d7,bingperf,https://blogs.bing.com/webmaster/2026/2/Introducing-AI-Performance-in-Bing-Webmaster-Tools-Public-Preview/,Taxa operacional com denominador fixado; ferramenta Bing fornece sinais de citação.
+G8,c-3d119f7942924710,compara,c-895a38b08f31a9eb,local,https://dapura.ia.br/,Concorrentes e método definidos antes da coleta.
+G8,c-fc207c03619468c2,examina,c-5b219a57cbee17d8,local,https://dapura.ia.br/,Inspeção com atributos e fontes verificáveis.
+G8,c-f8aa37d8f9a7b0d7,requer_registro_de,c-626f8b6503951a84,local,https://dapura.ia.br/,"Preservar modo, data, pergunta, denominador e evidência."

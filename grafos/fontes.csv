@@ -1,0 +1,14 @@
+id,nome,url
+search,Google Search Central — How Search works,https://developers.google.com/search/docs/fundamentals/how-search-works
+google_ai,Google Search Central — AI optimization guide,https://developers.google.com/search/docs/fundamentals/ai-optimization-guide
+geo,Aggarwal et al. — GEO: Generative Engine Optimization,https://arxiv.org/abs/2311.09735
+rag,Lewis et al. — Retrieval-Augmented Generation,https://arxiv.org/abs/2005.11401
+rdf,W3C RDF 1.1 Concepts,https://www.w3.org/TR/rdf-concepts/
+rdfprimer,W3C RDF 1.1 Primer,https://www.w3.org/TR/rdf11-primer/
+sparql,W3C SPARQL 1.1 Query Language,https://www.w3.org/TR/sparql11-query/
+schema,Schema.org,https://schema.org/
+sd,Google Search Central — Structured data guidelines,https://developers.google.com/search/docs/appearance/structured-data/sd-policies
+bing,Bing Webmaster Guidelines,https://www.bing.com/webmasters/help/webmaster-guidelines-30fba23a
+bingperf,Bing AI Performance,https://blogs.bing.com/webmaster/2026/2/Introducing-AI-Performance-in-Bing-Webmaster-Tools-Public-Preview/
+local,"daPura, definições e metodologia próprias",https://dapura.ia.br/
+wikidata,Wikidata Notability,https://www.wikidata.org/wiki/Wikidata:Notability

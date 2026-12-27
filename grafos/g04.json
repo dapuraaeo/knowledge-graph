@@ -1,0 +1,206 @@
+{
+  "grafo": "G4",
+  "nome": "Engenharia semântica",
+  "versao": "2026-12-27",
+  "escopo": "representacao interna; nao afirma relacoes no Wikidata",
+  "eixos": [
+    "E07",
+    "E08"
+  ],
+  "nos": [
+    {
+      "id": "c-09180c25d9564bb6",
+      "rotulo": "SPARQL",
+      "eixo": "E07",
+      "qid": null,
+      "status": "pesquisar_existencia_e_notabilidade"
+    },
+    {
+      "id": "c-21660dd151137bff",
+      "rotulo": "entidade nomeada",
+      "eixo": "E08",
+      "qid": null,
+      "status": "pesquisar_existencia_e_notabilidade"
+    },
+    {
+      "id": "c-218d73ad9280e80a",
+      "rotulo": "grafo de conhecimento",
+      "eixo": "E08",
+      "qid": "Q33002955",
+      "status": "qid_consultado_referencias_pendentes"
+    },
+    {
+      "id": "c-39f64fdd845cae10",
+      "rotulo": "banco de dados de grafos",
+      "eixo": "E08",
+      "qid": null,
+      "status": "pesquisar_existencia_e_notabilidade"
+    },
+    {
+      "id": "c-3bc88139530dc523",
+      "rotulo": "base de conhecimento",
+      "eixo": "E08",
+      "qid": null,
+      "status": "pesquisar_existencia_e_notabilidade"
+    },
+    {
+      "id": "c-5a7a4ed66e9eb078",
+      "rotulo": "anotação semântica",
+      "eixo": "E07",
+      "qid": null,
+      "status": "pesquisar_existencia_e_notabilidade"
+    },
+    {
+      "id": "c-5c00971a4148f8c9",
+      "rotulo": "web semântica",
+      "eixo": "E07",
+      "qid": "Q54837",
+      "status": "qid_consultado_referencias_pendentes"
+    },
+    {
+      "id": "c-6c8cfeb738e834ea",
+      "rotulo": "desambiguação",
+      "eixo": "E08",
+      "qid": null,
+      "status": "pesquisar_existencia_e_notabilidade"
+    },
+    {
+      "id": "c-72c589a170002bcd",
+      "rotulo": "ontologia",
+      "eixo": "E07",
+      "qid": null,
+      "status": "pesquisar_existencia_e_notabilidade"
+    },
+    {
+      "id": "c-7ded62230f026c40",
+      "rotulo": "representação de conhecimento",
+      "eixo": "E07",
+      "qid": null,
+      "status": "pesquisar_existencia_e_notabilidade"
+    },
+    {
+      "id": "c-8e3a982f876d6011",
+      "rotulo": "entidade",
+      "eixo": "E08",
+      "qid": null,
+      "status": "pesquisar_existencia_e_notabilidade"
+    },
+    {
+      "id": "c-8ea3344d91a3439b",
+      "rotulo": "reconhecimento de entidades nomeadas",
+      "eixo": "E07",
+      "qid": null,
+      "status": "pesquisar_existencia_e_notabilidade"
+    },
+    {
+      "id": "c-93768342590ec46a",
+      "rotulo": "Wikidata",
+      "eixo": "E08",
+      "qid": "Q2013",
+      "status": "qid_consultado_referencias_pendentes"
+    },
+    {
+      "id": "c-b67be825d5de5e41",
+      "rotulo": "vinculação de entidades",
+      "eixo": "E08",
+      "qid": null,
+      "status": "pesquisar_existencia_e_notabilidade"
+    },
+    {
+      "id": "c-bc9d1a62781b5483",
+      "rotulo": "interoperabilidade semântica",
+      "eixo": "E07",
+      "qid": null,
+      "status": "pesquisar_existencia_e_notabilidade"
+    },
+    {
+      "id": "c-c4cdf64f9289393a",
+      "rotulo": "resolução de entidades",
+      "eixo": "E08",
+      "qid": null,
+      "status": "pesquisar_existencia_e_notabilidade"
+    },
+    {
+      "id": "c-c5b040151cd9877a",
+      "rotulo": "RDF",
+      "eixo": "E07",
+      "qid": null,
+      "status": "pesquisar_existencia_e_notabilidade"
+    },
+    {
+      "id": "c-c896be1d24e23e62",
+      "rotulo": "alinhamento de ontologias",
+      "eixo": "E08",
+      "qid": null,
+      "status": "pesquisar_existencia_e_notabilidade"
+    },
+    {
+      "id": "c-ca982ad3fcf5c254",
+      "rotulo": "taxonomia",
+      "eixo": "E07",
+      "qid": null,
+      "status": "pesquisar_existencia_e_notabilidade"
+    },
+    {
+      "id": "c-d788a3e5a62f0254",
+      "rotulo": "dados ligados (linked data)",
+      "eixo": "E07",
+      "qid": "Q515701",
+      "status": "qid_consultado_referencias_pendentes"
+    },
+    {
+      "id": "c-ec20c1943a2865ef",
+      "rotulo": "vocabulário controlado",
+      "eixo": "E07",
+      "qid": null,
+      "status": "pesquisar_existencia_e_notabilidade"
+    }
+  ],
+  "arestas": [
+    {
+      "origem": "c-c5b040151cd9877a",
+      "relacao_local": "representa",
+      "destino": "c-218d73ad9280e80a",
+      "fonte_id": "rdfprimer",
+      "fonte": "https://www.w3.org/TR/rdf11-primer/",
+      "nota": "RDF representa relações em grafos de triplas; não todo grafo necessariamente usa RDF.",
+      "status": "relacao_interna_documentada"
+    },
+    {
+      "origem": "c-09180c25d9564bb6",
+      "relacao_local": "consulta",
+      "destino": "c-c5b040151cd9877a",
+      "fonte_id": "sparql",
+      "fonte": "https://www.w3.org/TR/sparql11-query/",
+      "nota": "Linguagem de consulta para dados RDF.",
+      "status": "relacao_interna_documentada"
+    },
+    {
+      "origem": "c-d788a3e5a62f0254",
+      "relacao_local": "pode_utilizar",
+      "destino": "c-c5b040151cd9877a",
+      "fonte_id": "rdfprimer",
+      "fonte": "https://www.w3.org/TR/rdf11-primer/",
+      "nota": "RDF é base comum de publicação de dados ligados.",
+      "status": "relacao_interna_documentada"
+    },
+    {
+      "origem": "c-72c589a170002bcd",
+      "relacao_local": "pode_apoiar",
+      "destino": "c-bc9d1a62781b5483",
+      "fonte_id": "rdfprimer",
+      "fonte": "https://www.w3.org/TR/rdf11-primer/",
+      "nota": "Vocabulários e ontologias organizam significado compartilhável.",
+      "status": "relacao_interna_documentada"
+    },
+    {
+      "origem": "c-93768342590ec46a",
+      "relacao_local": "representa",
+      "destino": "c-8e3a982f876d6011",
+      "fonte_id": "wikidata",
+      "fonte": "https://www.wikidata.org/wiki/Wikidata:Notability",
+      "nota": "Itens representam entidades identificáveis sujeitas à política de inclusão; não é uma declaração no Wikidata.",
+      "status": "relacao_interna_documentada"
+    }
+  ]
+}
