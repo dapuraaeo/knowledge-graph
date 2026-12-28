@@ -25,3 +25,6 @@ Perfis: https://github.com/dapuraaeo/knowledge-graph/blob/main/nos/perfis-oficia
 - Oito grafos conceituais: [grafos/README.md](grafos/README.md).
 - Wikidata: conector futuro, nenhum QID da empresa. Consultas e inventário em https://github.com/dapuraaeo/semantica.
 - Não confundir relações editoriais internas, fatos do site e declarações públicas do Wikidata. Reservar qualquer hipótese para revisão; não fabricar vínculo, métrica ou referência.
+
+## Camada editorial verificada
+[16 páginas-pilar](grafos/paginas-pilar.csv) e [48 links entre pilares](grafos/ligacoes-editoriais.csv), separados das afirmações conceituais. Referência: [índice publicado](https://github.com/dapuraaeo/blog/blob/main/pilares/README.md).
