@@ -12,3 +12,8 @@ bing,Bing Webmaster Guidelines,https://www.bing.com/webmasters/help/webmaster-gu
 bingperf,Bing AI Performance,https://blogs.bing.com/webmaster/2026/2/Introducing-AI-Performance-in-Bing-Webmaster-Tools-Public-Preview/
 local,"daPura, definições e metodologia próprias",https://dapura.ia.br/
 wikidata,Wikidata Notability,https://www.wikidata.org/wiki/Wikidata:Notability
+painel_semantico,daPura — vocabulário e relações do Painel à Vista,https://github.com/dapuraaeo/semantica/blob/main/painel-a-vista.md
+monitoramento,"daPura — critérios, medidas e limites",https://github.com/dapuraaeo/monitoring/blob/main/indicadores-painel.md
+wd_medicao,Wikidata — declaração de medição verificada Q138644643,https://www.wikidata.org/w/index.php?title=Q138644643&oldid=2592134646
+emnlp,Liu et al. — verificabilidade de respostas generativas,https://aclanthology.org/2023.findings-emnlp.467/
+catalogo,daPura — inventário de conceitos,https://github.com/dapuraaeo/semantica/blob/main/wikidata/inventario-de-conceitos.csv

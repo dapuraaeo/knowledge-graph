@@ -1,7 +1,7 @@
 {
   "grafo": "G6",
   "nome": "Conteúdo e distribuição",
-  "versao": "2026-12-27",
+  "versao": "2026-12-31",
   "escopo": "representacao interna; nao afirma relacoes no Wikidata",
   "eixos": [
     "E10",
@@ -20,7 +20,7 @@
       "rotulo": "unidade de resposta",
       "eixo": "E10",
       "qid": null,
-      "status": "pesquisar_existencia_e_notabilidade"
+      "status": "conceito_local_sem_qid"
     },
     {
       "id": "c-39d1374936544550",
@@ -33,15 +33,15 @@
       "id": "c-493fdf88f2302052",
       "rotulo": "marca",
       "eixo": "E12",
-      "qid": null,
-      "status": "pesquisar_existencia_e_notabilidade"
+      "qid": "Q431289",
+      "status": "qid_identidade_reconfirmada_declaracoes_pendentes"
     },
     {
       "id": "c-5551bf54c219659a",
       "rotulo": "gerenciamento de conteúdo",
       "eixo": "E10",
-      "qid": null,
-      "status": "pesquisar_existencia_e_notabilidade"
+      "qid": "Q173373",
+      "status": "qid_identidade_reconfirmada_declaracoes_pendentes"
     },
     {
       "id": "c-58c0f6f3abdaf8a4",
@@ -61,15 +61,15 @@
       "id": "c-7eb550a45e56065f",
       "rotulo": "marketing de conteúdo",
       "eixo": "E10",
-      "qid": null,
-      "status": "pesquisar_existencia_e_notabilidade"
+      "qid": "Q21086756",
+      "status": "qid_identidade_reconfirmada_declaracoes_pendentes"
     },
     {
       "id": "c-80051989699b02b3",
       "rotulo": "publicação digital",
       "eixo": "E10",
-      "qid": null,
-      "status": "pesquisar_existencia_e_notabilidade"
+      "qid": "Q1196904",
+      "status": "qid_identidade_reconfirmada_declaracoes_pendentes"
     },
     {
       "id": "c-81718139995f8cb0",
@@ -131,8 +131,8 @@
       "id": "c-da6cc27696171c02",
       "rotulo": "revisão de clientes",
       "eixo": "E12",
-      "qid": null,
-      "status": "pesquisar_existencia_e_notabilidade"
+      "qid": "Q5196473",
+      "status": "qid_identidade_reconfirmada_declaracoes_pendentes"
     },
     {
       "id": "c-def53e95f1fc7a2a",
@@ -152,8 +152,8 @@
       "id": "c-f1e13b26bce20eee",
       "rotulo": "arquitetura de informação",
       "eixo": "E10",
-      "qid": null,
-      "status": "pesquisar_existencia_e_notabilidade"
+      "qid": "Q845921",
+      "status": "qid_identidade_reconfirmada_declaracoes_pendentes"
     },
     {
       "id": "c-f6e37dca864b0f0d",
@@ -166,15 +166,15 @@
       "id": "c-fefdec6d1e06208b",
       "rotulo": "fonte primária",
       "eixo": "E13",
-      "qid": null,
-      "status": "pesquisar_existencia_e_notabilidade"
+      "qid": "Q112754",
+      "status": "qid_identidade_reconfirmada_declaracoes_pendentes"
     },
     {
       "id": "c-ffd4d4853e66c4e0",
       "rotulo": "reputação online",
       "eixo": "E12",
       "qid": null,
-      "status": "pesquisar_existencia_e_notabilidade"
+      "status": "candidato_cautela_sem_qid_atribuido"
     }
   ],
   "arestas": [

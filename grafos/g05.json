@@ -1,7 +1,7 @@
 {
   "grafo": "G5",
   "nome": "Dados estruturados",
-  "versao": "2026-12-27",
+  "versao": "2026-12-31",
   "escopo": "representacao interna; nao afirma relacoes no Wikidata",
   "eixos": [
     "E09",
@@ -13,14 +13,14 @@
       "rotulo": "FAQPage",
       "eixo": "E09",
       "qid": null,
-      "status": "pesquisar_existencia_e_notabilidade"
+      "status": "usar_uri_schema"
     },
     {
       "id": "c-10f7bb0c40414997",
       "rotulo": "Microdata",
       "eixo": "E09",
-      "qid": null,
-      "status": "pesquisar_existencia_e_notabilidade"
+      "qid": "Q3312185",
+      "status": "qid_identidade_reconfirmada_declaracoes_pendentes"
     },
     {
       "id": "c-16391d3665ca7477",
@@ -40,15 +40,15 @@
       "id": "c-1cf38f70b3223501",
       "rotulo": "servidor web",
       "eixo": "E11",
-      "qid": null,
-      "status": "pesquisar_existencia_e_notabilidade"
+      "qid": "Q11288",
+      "status": "qid_identidade_reconfirmada_declaracoes_pendentes"
     },
     {
       "id": "c-28e5ebabd9d8f6e2",
       "rotulo": "URL",
       "eixo": "E11",
-      "qid": null,
-      "status": "pesquisar_existencia_e_notabilidade"
+      "qid": "Q42253",
+      "status": "qid_identidade_reconfirmada_declaracoes_pendentes"
     },
     {
       "id": "c-2be689b514cb1a16",
@@ -62,28 +62,28 @@
       "rotulo": "URL canônica",
       "eixo": "E11",
       "qid": null,
-      "status": "pesquisar_existencia_e_notabilidade"
+      "status": "relacionado_sem_equivalencia"
     },
     {
       "id": "c-3e1943522517e813",
       "rotulo": "HTTPS",
       "eixo": "E11",
-      "qid": null,
-      "status": "pesquisar_existencia_e_notabilidade"
+      "qid": "Q44484",
+      "status": "qid_identidade_reconfirmada_declaracoes_pendentes"
     },
     {
       "id": "c-468aeb1eab5322e0",
       "rotulo": "WebPage",
       "eixo": "E09",
       "qid": null,
-      "status": "pesquisar_existencia_e_notabilidade"
+      "status": "usar_uri_schema"
     },
     {
       "id": "c-5bca70389a8bccfd",
       "rotulo": "BreadcrumbList",
       "eixo": "E09",
       "qid": null,
-      "status": "pesquisar_existencia_e_notabilidade"
+      "status": "usar_uri_schema"
     },
     {
       "id": "c-6b0d1c558c93b0e2",
@@ -97,14 +97,14 @@
       "rotulo": "WebSite",
       "eixo": "E09",
       "qid": null,
-      "status": "pesquisar_existencia_e_notabilidade"
+      "status": "usar_uri_schema"
     },
     {
       "id": "c-870b1fc137c2af20",
       "rotulo": "robots.txt",
       "eixo": "E11",
       "qid": null,
-      "status": "pesquisar_existencia_e_notabilidade"
+      "status": "candidato_cautela_sem_qid_atribuido"
     },
     {
       "id": "c-8c54ef03383f428d",
@@ -117,15 +117,15 @@
       "id": "c-8e3a982f876d6011",
       "rotulo": "entidade",
       "eixo": "E08",
-      "qid": null,
-      "status": "pesquisar_existencia_e_notabilidade"
+      "qid": "Q35120",
+      "status": "qid_identidade_reconfirmada_declaracoes_pendentes"
     },
     {
       "id": "c-94db7472cf09d116",
       "rotulo": "RDFa",
       "eixo": "E09",
-      "qid": null,
-      "status": "pesquisar_existencia_e_notabilidade"
+      "qid": "Q507673",
+      "status": "qid_identidade_reconfirmada_declaracoes_pendentes"
     },
     {
       "id": "c-95115987c25ac6ce",
@@ -146,14 +146,14 @@
       "rotulo": "Service",
       "eixo": "E09",
       "qid": null,
-      "status": "pesquisar_existencia_e_notabilidade"
+      "status": "usar_uri_schema"
     },
     {
       "id": "c-af3a1bb312bf8430",
       "rotulo": "Organization",
       "eixo": "E09",
       "qid": null,
-      "status": "pesquisar_existencia_e_notabilidade"
+      "status": "usar_uri_schema"
     },
     {
       "id": "c-b55743cece935db4",
@@ -166,29 +166,29 @@
       "id": "c-bf92a04e60b4b236",
       "rotulo": "XML",
       "eixo": "E11",
-      "qid": null,
-      "status": "pesquisar_existencia_e_notabilidade"
+      "qid": "Q2115",
+      "status": "qid_identidade_reconfirmada_declaracoes_pendentes"
     },
     {
       "id": "c-d2b05feac23e0be6",
       "rotulo": "hiperlink",
       "eixo": "E11",
-      "qid": null,
-      "status": "pesquisar_existencia_e_notabilidade"
+      "qid": "Q102014",
+      "status": "qid_identidade_reconfirmada_declaracoes_pendentes"
     },
     {
       "id": "c-e0603c499aae47eb",
       "rotulo": "HTTP",
       "eixo": "E11",
-      "qid": null,
-      "status": "pesquisar_existencia_e_notabilidade"
+      "qid": "Q8777",
+      "status": "qid_identidade_reconfirmada_declaracoes_pendentes"
     },
     {
       "id": "c-e5e239560bc125a2",
       "rotulo": "HTML",
       "eixo": "E11",
-      "qid": null,
-      "status": "pesquisar_existencia_e_notabilidade"
+      "qid": "Q8811",
+      "status": "qid_identidade_reconfirmada_declaracoes_pendentes"
     },
     {
       "id": "c-f3fbe4cefa1b3dc4",
@@ -208,8 +208,8 @@
       "id": "c-faac5d3d18c4b344",
       "rotulo": "rastreador da web",
       "eixo": "E11",
-      "qid": null,
-      "status": "pesquisar_existencia_e_notabilidade"
+      "qid": "Q45842",
+      "status": "qid_identidade_reconfirmada_declaracoes_pendentes"
     }
   ],
   "arestas": [

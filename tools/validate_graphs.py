@@ -12,6 +12,7 @@ for f in sorted(ROOT.glob('g[0-9][0-9].json')):
     g=json.loads(f.read_text(encoding='utf-8')); gid=g['grafo'];gidset.add(gid)
     ids={n['id'] for n in g['nos']}
     assert ids<=set(index) and len(ids)==len(g['nos'])
+    assert all({**n,'qid':n['qid'] or ''}==index[n['id']] for n in g['nos']), 'Snapshot divergente do catálogo de nós'
     assert all(e['origem'] in ids and e['destino'] in ids and sources[e['fonte_id']]==e['fonte'] and e['status']=='relacao_interna_documentada' for e in g['arestas'])
     assert {(e['origem'],e['relacao_local'],e['destino']) for e in g['arestas']}=={(e['origem'],e['relacao_local'],e['destino']) for e in edges if e['grafo']==gid}
 assert gidset=={f'G{i}' for i in range(1,9)}
@@ -32,3 +33,18 @@ for l in links:
     assert l['relacao']=='liga_editorialmente_a'
 assert all(sum(l['origem']==p for l in links)==3 for p in page_by_id)
 print('OK: 16 páginas-pilar e 48 ligações editoriais, camada separada.')
+
+# Coerência das três camadas e dos identificadores consultados.
+layers=rows('camadas-conceituais.csv')
+manifest=json.loads((ROOT/'versao-catalogo.json').read_text(encoding='utf-8'))
+assert len(layers)==len(nodes)==manifest['linhas']
+assert len({n['qid'] for n in nodes if n['qid']})==manifest['qids_distintos']
+assert len([n for n in nodes if n['qid']])==manifest['qids_distintos']
+assert len({l['id_conceito'] for l in layers})==len(nodes)
+assert {l['id_conceito'] for l in layers}==set(index)
+assert all(l['conceito']==index[l['id_conceito']]['rotulo'] and l['eixo']==index[l['id_conceito']]['eixo'] and l['qid_referencia']==index[l['id_conceito']]['qid'] and l['status']==index[l['id_conceito']]['status'] for l in layers)
+def level(e):
+    return 'N1' if e in {'E02','E03','E13','E14','E15','E16'} else 'N2' if e in {'E04','E05','E06','E07','E08','E09'} else 'N3'
+assert all(l['nivel'].startswith(level(l['eixo'])) for l in layers)
+assert len(edges)==len({(e['grafo'],e['origem'],e['relacao_local'],e['destino']) for e in edges})==manifest['relacoes_locais']
+print('OK: %s linhas, %s QIDs distintos, três níveis, %s relações internas; nenhuma inferência de identidade empresarial.' % (manifest['linhas'],manifest['qids_distintos'],manifest['relacoes_locais']))

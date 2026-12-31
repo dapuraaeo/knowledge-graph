@@ -1,7 +1,7 @@
 {
   "grafo": "G4",
   "nome": "Engenharia semântica",
-  "versao": "2026-12-27",
+  "versao": "2026-12-31",
   "escopo": "representacao interna; nao afirma relacoes no Wikidata",
   "eixos": [
     "E07",
@@ -12,8 +12,8 @@
       "id": "c-09180c25d9564bb6",
       "rotulo": "SPARQL",
       "eixo": "E07",
-      "qid": null,
-      "status": "pesquisar_existencia_e_notabilidade"
+      "qid": "Q54871",
+      "status": "qid_identidade_reconfirmada_declaracoes_pendentes"
     },
     {
       "id": "c-21660dd151137bff",
@@ -33,8 +33,8 @@
       "id": "c-39f64fdd845cae10",
       "rotulo": "banco de dados de grafos",
       "eixo": "E08",
-      "qid": null,
-      "status": "pesquisar_existencia_e_notabilidade"
+      "qid": "Q595971",
+      "status": "qid_identidade_reconfirmada_declaracoes_pendentes"
     },
     {
       "id": "c-3bc88139530dc523",
@@ -62,35 +62,35 @@
       "rotulo": "desambiguação",
       "eixo": "E08",
       "qid": null,
-      "status": "pesquisar_existencia_e_notabilidade"
+      "status": "relacionado_sem_equivalencia"
     },
     {
       "id": "c-72c589a170002bcd",
       "rotulo": "ontologia",
       "eixo": "E07",
-      "qid": null,
-      "status": "pesquisar_existencia_e_notabilidade"
+      "qid": "Q324254",
+      "status": "qid_identidade_reconfirmada_declaracoes_pendentes"
     },
     {
       "id": "c-7ded62230f026c40",
       "rotulo": "representação de conhecimento",
       "eixo": "E07",
       "qid": null,
-      "status": "pesquisar_existencia_e_notabilidade"
+      "status": "relacionado_sem_equivalencia"
     },
     {
       "id": "c-8e3a982f876d6011",
       "rotulo": "entidade",
       "eixo": "E08",
-      "qid": null,
-      "status": "pesquisar_existencia_e_notabilidade"
+      "qid": "Q35120",
+      "status": "qid_identidade_reconfirmada_declaracoes_pendentes"
     },
     {
       "id": "c-8ea3344d91a3439b",
       "rotulo": "reconhecimento de entidades nomeadas",
       "eixo": "E07",
-      "qid": null,
-      "status": "pesquisar_existencia_e_notabilidade"
+      "qid": "Q403574",
+      "status": "qid_identidade_reconfirmada_declaracoes_pendentes"
     },
     {
       "id": "c-93768342590ec46a",
@@ -103,8 +103,8 @@
       "id": "c-b67be825d5de5e41",
       "rotulo": "vinculação de entidades",
       "eixo": "E08",
-      "qid": null,
-      "status": "pesquisar_existencia_e_notabilidade"
+      "qid": "Q17012245",
+      "status": "qid_identidade_reconfirmada_declaracoes_pendentes"
     },
     {
       "id": "c-bc9d1a62781b5483",
@@ -118,28 +118,28 @@
       "rotulo": "resolução de entidades",
       "eixo": "E08",
       "qid": null,
-      "status": "pesquisar_existencia_e_notabilidade"
+      "status": "relacionado_sem_equivalencia"
     },
     {
       "id": "c-c5b040151cd9877a",
       "rotulo": "RDF",
       "eixo": "E07",
-      "qid": null,
-      "status": "pesquisar_existencia_e_notabilidade"
+      "qid": "Q54872",
+      "status": "qid_identidade_reconfirmada_declaracoes_pendentes"
     },
     {
       "id": "c-c896be1d24e23e62",
       "rotulo": "alinhamento de ontologias",
       "eixo": "E08",
-      "qid": null,
-      "status": "pesquisar_existencia_e_notabilidade"
+      "qid": "Q1224764",
+      "status": "qid_identidade_reconfirmada_declaracoes_pendentes"
     },
     {
       "id": "c-ca982ad3fcf5c254",
       "rotulo": "taxonomia",
       "eixo": "E07",
-      "qid": null,
-      "status": "pesquisar_existencia_e_notabilidade"
+      "qid": "Q7211",
+      "status": "qid_identidade_reconfirmada_declaracoes_pendentes"
     },
     {
       "id": "c-d788a3e5a62f0254",
@@ -152,8 +152,8 @@
       "id": "c-ec20c1943a2865ef",
       "rotulo": "vocabulário controlado",
       "eixo": "E07",
-      "qid": null,
-      "status": "pesquisar_existencia_e_notabilidade"
+      "qid": "Q1469824",
+      "status": "qid_identidade_reconfirmada_declaracoes_pendentes"
     }
   ],
   "arestas": [
