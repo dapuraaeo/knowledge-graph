@@ -1,7 +1,7 @@
 {
   "grafo": "G8",
   "nome": "Monitoramento e avaliação",
-  "versao": "2026-12-27",
+  "versao": "2026-12-31",
   "escopo": "representacao interna; nao afirma relacoes no Wikidata",
   "eixos": [
     "E14",
@@ -9,6 +9,13 @@
     "E16"
   ],
   "nos": [
+    {
+      "id": "c-06fe15b17ad1dc7d",
+      "rotulo": "Answer Engine Optimization (AEO)",
+      "eixo": "E02",
+      "qid": "Q97171941",
+      "status": "qid_consultado_referencias_pendentes"
+    },
     {
       "id": "c-11cc777c8984549a",
       "rotulo": "participação de voz",
@@ -28,7 +35,7 @@
       "rotulo": "taxa de recomendação",
       "eixo": "E14",
       "qid": null,
-      "status": "pesquisar_existencia_e_notabilidade"
+      "status": "conceito_local_sem_qid"
     },
     {
       "id": "c-3d119f7942924710",
@@ -38,11 +45,18 @@
       "status": "pesquisar_existencia_e_notabilidade"
     },
     {
+      "id": "c-3de098aa460a6615",
+      "rotulo": "Indicadores de presença em IA",
+      "eixo": "E14",
+      "qid": null,
+      "status": "conceito_local_sem_qid"
+    },
+    {
       "id": "c-5874449362f193f7",
       "rotulo": "inteligência competitiva",
       "eixo": "E15",
-      "qid": null,
-      "status": "pesquisar_existencia_e_notabilidade"
+      "qid": "Q552515",
+      "status": "qid_identidade_reconfirmada_declaracoes_pendentes"
     },
     {
       "id": "c-5972178c511ffc15",
@@ -59,23 +73,37 @@
       "status": "pesquisar_existencia_e_notabilidade"
     },
     {
+      "id": "c-600f197edec412a7",
+      "rotulo": "Painel à Vista",
+      "eixo": "E14",
+      "qid": null,
+      "status": "conceito_local_sem_qid"
+    },
+    {
       "id": "c-626f8b6503951a84",
       "rotulo": "indicador de desempenho",
       "eixo": "E14",
-      "qid": null,
-      "status": "pesquisar_existencia_e_notabilidade"
+      "qid": "Q860554",
+      "status": "qid_identidade_reconfirmada_declaracoes_pendentes"
     },
     {
       "id": "c-63687086756963b5",
       "rotulo": "alucinação em IA",
       "eixo": "E16",
-      "qid": null,
-      "status": "pesquisar_existencia_e_notabilidade"
+      "qid": "Q116197048",
+      "status": "qid_identidade_reconfirmada_declaracoes_pendentes"
     },
     {
       "id": "c-68752874c1080743",
       "rotulo": "precisão",
       "eixo": "E16",
+      "qid": null,
+      "status": "relacionado_sem_equivalencia"
+    },
+    {
+      "id": "c-6d84c51e43e43303",
+      "rotulo": "recomendação",
+      "eixo": "E13",
       "qid": null,
       "status": "pesquisar_existencia_e_notabilidade"
     },
@@ -91,7 +119,7 @@
       "rotulo": "cobertura",
       "eixo": "E16",
       "qid": null,
-      "status": "pesquisar_existencia_e_notabilidade"
+      "status": "relacionado_sem_equivalencia"
     },
     {
       "id": "c-81718139995f8cb0",
@@ -105,7 +133,14 @@
       "rotulo": "comparação de desempenho",
       "eixo": "E15",
       "qid": null,
-      "status": "pesquisar_existencia_e_notabilidade"
+      "status": "relacionado_sem_equivalencia"
+    },
+    {
+      "id": "c-8ec18b3349f4cee8",
+      "rotulo": "Indicadores de AEO",
+      "eixo": "E14",
+      "qid": null,
+      "status": "conceito_local_sem_qid"
     },
     {
       "id": "c-9184508c1b49c2bf",
@@ -115,11 +150,25 @@
       "status": "pesquisar_existencia_e_notabilidade"
     },
     {
+      "id": "c-ac80673623c0a8c7",
+      "rotulo": "visibilidade em busca com IA",
+      "eixo": "E03",
+      "qid": "Q138646003",
+      "status": "qid_relacao_verificada_declaracoes_pendentes"
+    },
+    {
+      "id": "c-bcab44197b313503",
+      "rotulo": "Indicadores de IA",
+      "eixo": "E14",
+      "qid": null,
+      "status": "conceito_local_sem_qid"
+    },
+    {
       "id": "c-bf91cdbe9dbeae5c",
       "rotulo": "taxa de citação",
       "eixo": "E14",
       "qid": null,
-      "status": "pesquisar_existencia_e_notabilidade"
+      "status": "conceito_local_sem_qid"
     },
     {
       "id": "c-d0b5f0c3845a1385",
@@ -147,7 +196,7 @@
       "rotulo": "exatidão",
       "eixo": "E16",
       "qid": null,
-      "status": "pesquisar_existencia_e_notabilidade"
+      "status": "relacionado_sem_equivalencia"
     },
     {
       "id": "c-e1a27947b2b19acc",
@@ -155,6 +204,13 @@
       "eixo": "E16",
       "qid": null,
       "status": "pesquisar_existencia_e_notabilidade"
+    },
+    {
+      "id": "c-e211ce1850caa4f0",
+      "rotulo": "pontuação de visibilidade em busca com IA",
+      "eixo": "E14",
+      "qid": "Q138644643",
+      "status": "qid_relacao_verificada_declaracoes_pendentes"
     },
     {
       "id": "c-eec25076d7f4c7d7",
@@ -168,7 +224,7 @@
       "rotulo": "reprodutibilidade",
       "eixo": "E16",
       "qid": null,
-      "status": "pesquisar_existencia_e_notabilidade"
+      "status": "candidato_cautela_sem_qid_atribuido"
     },
     {
       "id": "c-fc207c03619468c2",
@@ -229,6 +285,96 @@
       "fonte_id": "local",
       "fonte": "https://dapura.ia.br/",
       "nota": "Preservar modo, data, pergunta, denominador e evidência.",
+      "status": "relacao_interna_documentada"
+    },
+    {
+      "origem": "c-8ec18b3349f4cee8",
+      "relacao_local": "categoria_aplicada_de",
+      "destino": "c-bcab44197b313503",
+      "fonte_id": "painel_semantico",
+      "fonte": "https://github.com/dapuraaeo/semantica/blob/main/painel-a-vista.md",
+      "nota": "Relação local de escopo nesse serviço, não equivalência universal.",
+      "status": "relacao_interna_documentada"
+    },
+    {
+      "origem": "c-3de098aa460a6615",
+      "relacao_local": "subconjunto_operacional_de",
+      "destino": "c-8ec18b3349f4cee8",
+      "fonte_id": "painel_semantico",
+      "fonte": "https://github.com/dapuraaeo/semantica/blob/main/painel-a-vista.md",
+      "nota": "Medições do fenômeno observado; não esgotam toda avaliação do trabalho de otimização.",
+      "status": "relacao_interna_documentada"
+    },
+    {
+      "origem": "c-600f197edec412a7",
+      "relacao_local": "pode_exibir",
+      "destino": "c-3de098aa460a6615",
+      "fonte_id": "painel_semantico",
+      "fonte": "https://github.com/dapuraaeo/semantica/blob/main/painel-a-vista.md",
+      "nota": "Somente dados pertinentes a plano e recursos efetivamente liberados; interface em homologação.",
+      "status": "relacao_interna_documentada"
+    },
+    {
+      "origem": "c-e211ce1850caa4f0",
+      "relacao_local": "mensura",
+      "destino": "c-ac80673623c0a8c7",
+      "fonte_id": "wd_medicao",
+      "fonte": "https://www.wikidata.org/w/index.php?title=Q138644643&oldid=2592134646",
+      "nota": "Correspondência pública preexistente P2575 com referência adicionada; não equivale ao conjunto de indicadores.",
+      "status": "relacao_interna_documentada"
+    },
+    {
+      "origem": "c-3de098aa460a6615",
+      "relacao_local": "inclui_metrica",
+      "destino": "c-bf91cdbe9dbeae5c",
+      "fonte_id": "monitoramento",
+      "fonte": "https://github.com/dapuraaeo/monitoring/blob/main/indicadores-painel.md",
+      "nota": "Citação verificável em respostas válidas elegíveis.",
+      "status": "relacao_interna_documentada"
+    },
+    {
+      "origem": "c-3de098aa460a6615",
+      "relacao_local": "inclui_metrica",
+      "destino": "c-1fe471067bce1dfc",
+      "fonte_id": "monitoramento",
+      "fonte": "https://github.com/dapuraaeo/monitoring/blob/main/indicadores-painel.md",
+      "nota": "Recomendação explícita em respostas válidas elegíveis; distinta de citação.",
+      "status": "relacao_interna_documentada"
+    },
+    {
+      "origem": "c-1fe471067bce1dfc",
+      "relacao_local": "mede",
+      "destino": "c-6d84c51e43e43303",
+      "fonte_id": "monitoramento",
+      "fonte": "https://github.com/dapuraaeo/monitoring/blob/main/indicadores-painel.md",
+      "nota": "Desfecho observável na amostra; não demonstra contratação ou venda.",
+      "status": "relacao_interna_documentada"
+    },
+    {
+      "origem": "c-3de098aa460a6615",
+      "relacao_local": "acompanha",
+      "destino": "c-81718139995f8cb0",
+      "fonte_id": "monitoramento",
+      "fonte": "https://github.com/dapuraaeo/monitoring/blob/main/indicadores-painel.md",
+      "nota": "Nomeação e citação são registradas separadamente.",
+      "status": "relacao_interna_documentada"
+    },
+    {
+      "origem": "c-5972178c511ffc15",
+      "relacao_local": "pode_verificar",
+      "destino": "c-5b219a57cbee17d8",
+      "fonte_id": "emnlp",
+      "fonte": "https://aclanthology.org/2023.findings-emnlp.467/",
+      "nota": "A avaliação requer rubrica e evidência; não atribui precisão universal ao sistema.",
+      "status": "relacao_interna_documentada"
+    },
+    {
+      "origem": "c-8ec18b3349f4cee8",
+      "relacao_local": "aplica_se_ao_acompanhamento_de",
+      "destino": "c-06fe15b17ad1dc7d",
+      "fonte_id": "painel_semantico",
+      "fonte": "https://github.com/dapuraaeo/semantica/blob/main/painel-a-vista.md",
+      "nota": "Relação analítica, sem afirmar efeito causal da operação.",
       "status": "relacao_interna_documentada"
     }
   ]

@@ -1,7 +1,7 @@
 {
   "grafo": "G7",
   "nome": "Menção, citação e autoridade",
-  "versao": "2026-12-27",
+  "versao": "2026-12-31",
   "escopo": "representacao interna; nao afirma relacoes no Wikidata",
   "eixos": [
     "E12",
@@ -19,8 +19,8 @@
       "id": "c-493fdf88f2302052",
       "rotulo": "marca",
       "eixo": "E12",
-      "qid": null,
-      "status": "pesquisar_existencia_e_notabilidade"
+      "qid": "Q431289",
+      "status": "qid_identidade_reconfirmada_declaracoes_pendentes"
     },
     {
       "id": "c-5b599f7b572a6b0a",
@@ -55,7 +55,7 @@
       "rotulo": "atribuição",
       "eixo": "E13",
       "qid": null,
-      "status": "pesquisar_existencia_e_notabilidade"
+      "status": "relacionado_sem_equivalencia"
     },
     {
       "id": "c-a12264e636d89bbc",
@@ -96,8 +96,8 @@
       "id": "c-da6cc27696171c02",
       "rotulo": "revisão de clientes",
       "eixo": "E12",
-      "qid": null,
-      "status": "pesquisar_existencia_e_notabilidade"
+      "qid": "Q5196473",
+      "status": "qid_identidade_reconfirmada_declaracoes_pendentes"
     },
     {
       "id": "c-e2a530e251d36750",
@@ -111,7 +111,7 @@
       "rotulo": "qualidade da fonte",
       "eixo": "E13",
       "qid": null,
-      "status": "pesquisar_existencia_e_notabilidade"
+      "status": "conceito_local_sem_qid"
     },
     {
       "id": "c-eec25076d7f4c7d7",
@@ -131,15 +131,15 @@
       "id": "c-fefdec6d1e06208b",
       "rotulo": "fonte primária",
       "eixo": "E13",
-      "qid": null,
-      "status": "pesquisar_existencia_e_notabilidade"
+      "qid": "Q112754",
+      "status": "qid_identidade_reconfirmada_declaracoes_pendentes"
     },
     {
       "id": "c-ffd4d4853e66c4e0",
       "rotulo": "reputação online",
       "eixo": "E12",
       "qid": null,
-      "status": "pesquisar_existencia_e_notabilidade"
+      "status": "candidato_cautela_sem_qid_atribuido"
     }
   ],
   "arestas": [

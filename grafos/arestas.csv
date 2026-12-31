@@ -39,3 +39,14 @@ G8,c-bf91cdbe9dbeae5c,mede,c-eec25076d7f4c7d7,bingperf,https://blogs.bing.com/we
 G8,c-3d119f7942924710,compara,c-895a38b08f31a9eb,local,https://dapura.ia.br/,Concorrentes e método definidos antes da coleta.
 G8,c-fc207c03619468c2,examina,c-5b219a57cbee17d8,local,https://dapura.ia.br/,Inspeção com atributos e fontes verificáveis.
 G8,c-f8aa37d8f9a7b0d7,requer_registro_de,c-626f8b6503951a84,local,https://dapura.ia.br/,"Preservar modo, data, pergunta, denominador e evidência."
+G1,c-30f50f7fa4fa466a,alias_editorial_de,c-086dc8644ad982d2,catalogo,https://github.com/dapuraaeo/semantica/blob/main/wikidata/inventario-de-conceitos.csv,"Uma única referência externa Q180711; SEO permanece abreviação local e nó legado, não outro item."
+G8,c-8ec18b3349f4cee8,categoria_aplicada_de,c-bcab44197b313503,painel_semantico,https://github.com/dapuraaeo/semantica/blob/main/painel-a-vista.md,"Relação local de escopo nesse serviço, não equivalência universal."
+G8,c-3de098aa460a6615,subconjunto_operacional_de,c-8ec18b3349f4cee8,painel_semantico,https://github.com/dapuraaeo/semantica/blob/main/painel-a-vista.md,Medições do fenômeno observado; não esgotam toda avaliação do trabalho de otimização.
+G8,c-600f197edec412a7,pode_exibir,c-3de098aa460a6615,painel_semantico,https://github.com/dapuraaeo/semantica/blob/main/painel-a-vista.md,Somente dados pertinentes a plano e recursos efetivamente liberados; interface em homologação.
+G8,c-e211ce1850caa4f0,mensura,c-ac80673623c0a8c7,wd_medicao,https://www.wikidata.org/w/index.php?title=Q138644643&oldid=2592134646,Correspondência pública preexistente P2575 com referência adicionada; não equivale ao conjunto de indicadores.
+G8,c-3de098aa460a6615,inclui_metrica,c-bf91cdbe9dbeae5c,monitoramento,https://github.com/dapuraaeo/monitoring/blob/main/indicadores-painel.md,Citação verificável em respostas válidas elegíveis.
+G8,c-3de098aa460a6615,inclui_metrica,c-1fe471067bce1dfc,monitoramento,https://github.com/dapuraaeo/monitoring/blob/main/indicadores-painel.md,Recomendação explícita em respostas válidas elegíveis; distinta de citação.
+G8,c-1fe471067bce1dfc,mede,c-6d84c51e43e43303,monitoramento,https://github.com/dapuraaeo/monitoring/blob/main/indicadores-painel.md,Desfecho observável na amostra; não demonstra contratação ou venda.
+G8,c-3de098aa460a6615,acompanha,c-81718139995f8cb0,monitoramento,https://github.com/dapuraaeo/monitoring/blob/main/indicadores-painel.md,Nomeação e citação são registradas separadamente.
+G8,c-5972178c511ffc15,pode_verificar,c-5b219a57cbee17d8,emnlp,https://aclanthology.org/2023.findings-emnlp.467/,A avaliação requer rubrica e evidência; não atribui precisão universal ao sistema.
+G8,c-8ec18b3349f4cee8,aplica_se_ao_acompanhamento_de,c-06fe15b17ad1dc7d,painel_semantico,https://github.com/dapuraaeo/semantica/blob/main/painel-a-vista.md,"Relação analítica, sem afirmar efeito causal da operação."

@@ -1,7 +1,7 @@
 {
   "grafo": "G1",
   "nome": "Busca e SEO",
-  "versao": "2026-12-27",
+  "versao": "2026-12-31",
   "escopo": "representacao interna; nao afirma relacoes no Wikidata",
   "eixos": [
     "E01",
@@ -24,11 +24,18 @@
       "status": "pesquisar_existencia_e_notabilidade"
     },
     {
+      "id": "c-086dc8644ad982d2",
+      "rotulo": "Search Engine Optimization (SEO)",
+      "eixo": "E01",
+      "qid": "Q180711",
+      "status": "qid_consultado_referencias_pendentes"
+    },
+    {
       "id": "c-170810a6b6671e33",
       "rotulo": "busca semântica",
       "eixo": "E05",
-      "qid": null,
-      "status": "pesquisar_existencia_e_notabilidade"
+      "qid": "Q1891170",
+      "status": "qid_identidade_reconfirmada_declaracoes_pendentes"
     },
     {
       "id": "c-17c0de141f26228e",
@@ -41,43 +48,43 @@
       "id": "c-1cf38f70b3223501",
       "rotulo": "servidor web",
       "eixo": "E11",
-      "qid": null,
-      "status": "pesquisar_existencia_e_notabilidade"
+      "qid": "Q11288",
+      "status": "qid_identidade_reconfirmada_declaracoes_pendentes"
     },
     {
       "id": "c-28e5ebabd9d8f6e2",
       "rotulo": "URL",
       "eixo": "E11",
-      "qid": null,
-      "status": "pesquisar_existencia_e_notabilidade"
+      "qid": "Q42253",
+      "status": "qid_identidade_reconfirmada_declaracoes_pendentes"
     },
     {
       "id": "c-2b7a0e89f51e866d",
       "rotulo": "SEO local",
       "eixo": "E01",
-      "qid": null,
-      "status": "pesquisar_existencia_e_notabilidade"
+      "qid": "Q30324357",
+      "status": "qid_identidade_reconfirmada_declaracoes_pendentes"
     },
     {
       "id": "c-30f50f7fa4fa466a",
       "rotulo": "SEO",
       "eixo": "E01",
       "qid": null,
-      "status": "pesquisar_existencia_e_notabilidade"
+      "status": "alias_local_de_search_engine_optimization"
     },
     {
       "id": "c-3c0398cc51b8ba28",
       "rotulo": "URL canônica",
       "eixo": "E11",
       "qid": null,
-      "status": "pesquisar_existencia_e_notabilidade"
+      "status": "relacionado_sem_equivalencia"
     },
     {
       "id": "c-3e1943522517e813",
       "rotulo": "HTTPS",
       "eixo": "E11",
-      "qid": null,
-      "status": "pesquisar_existencia_e_notabilidade"
+      "qid": "Q44484",
+      "status": "qid_identidade_reconfirmada_declaracoes_pendentes"
     },
     {
       "id": "c-5ccaec8e8a4dde14",
@@ -111,15 +118,15 @@
       "id": "c-7313d16723a220dd",
       "rotulo": "pesquisa de palavras-chave",
       "eixo": "E05",
-      "qid": null,
-      "status": "pesquisar_existencia_e_notabilidade"
+      "qid": "Q6398555",
+      "status": "qid_identidade_reconfirmada_declaracoes_pendentes"
     },
     {
       "id": "c-8011bb20c668e834",
       "rotulo": "busca orgânica",
       "eixo": "E01",
-      "qid": null,
-      "status": "pesquisar_existencia_e_notabilidade"
+      "qid": "Q148461",
+      "status": "qid_identidade_reconfirmada_declaracoes_pendentes"
     },
     {
       "id": "c-83bf064d7fe095b8",
@@ -133,7 +140,7 @@
       "rotulo": "robots.txt",
       "eixo": "E11",
       "qid": null,
-      "status": "pesquisar_existencia_e_notabilidade"
+      "status": "candidato_cautela_sem_qid_atribuido"
     },
     {
       "id": "c-8bd283178413394f",
@@ -146,8 +153,8 @@
       "id": "c-902988a34991b23e",
       "rotulo": "link building",
       "eixo": "E01",
-      "qid": null,
-      "status": "pesquisar_existencia_e_notabilidade"
+      "qid": "Q1569371",
+      "status": "qid_identidade_reconfirmada_declaracoes_pendentes"
     },
     {
       "id": "c-95115987c25ac6ce",
@@ -181,8 +188,8 @@
       "id": "c-bf92a04e60b4b236",
       "rotulo": "XML",
       "eixo": "E11",
-      "qid": null,
-      "status": "pesquisar_existencia_e_notabilidade"
+      "qid": "Q2115",
+      "status": "qid_identidade_reconfirmada_declaracoes_pendentes"
     },
     {
       "id": "c-c4f036aa4144c008",
@@ -195,22 +202,22 @@
       "id": "c-cb148b5bf0a9ee0c",
       "rotulo": "pesquisa de mercado",
       "eixo": "E05",
-      "qid": null,
-      "status": "pesquisar_existencia_e_notabilidade"
+      "qid": "Q913709",
+      "status": "qid_identidade_reconfirmada_declaracoes_pendentes"
     },
     {
       "id": "c-d2b05feac23e0be6",
       "rotulo": "hiperlink",
       "eixo": "E11",
-      "qid": null,
-      "status": "pesquisar_existencia_e_notabilidade"
+      "qid": "Q102014",
+      "status": "qid_identidade_reconfirmada_declaracoes_pendentes"
     },
     {
       "id": "c-d39f28758953ccb7",
       "rotulo": "search engine results page",
       "eixo": "E01",
-      "qid": null,
-      "status": "pesquisar_existencia_e_notabilidade"
+      "qid": "Q2704141",
+      "status": "qid_identidade_reconfirmada_declaracoes_pendentes"
     },
     {
       "id": "c-dfa535adca22c7a3",
@@ -223,15 +230,15 @@
       "id": "c-e0603c499aae47eb",
       "rotulo": "HTTP",
       "eixo": "E11",
-      "qid": null,
-      "status": "pesquisar_existencia_e_notabilidade"
+      "qid": "Q8777",
+      "status": "qid_identidade_reconfirmada_declaracoes_pendentes"
     },
     {
       "id": "c-e5e239560bc125a2",
       "rotulo": "HTML",
       "eixo": "E11",
-      "qid": null,
-      "status": "pesquisar_existencia_e_notabilidade"
+      "qid": "Q8811",
+      "status": "qid_identidade_reconfirmada_declaracoes_pendentes"
     },
     {
       "id": "c-f1928a73191e7406",
@@ -244,8 +251,8 @@
       "id": "c-faac5d3d18c4b344",
       "rotulo": "rastreador da web",
       "eixo": "E11",
-      "qid": null,
-      "status": "pesquisar_existencia_e_notabilidade"
+      "qid": "Q45842",
+      "status": "qid_identidade_reconfirmada_declaracoes_pendentes"
     }
   ],
   "arestas": [
@@ -292,6 +299,15 @@
       "fonte_id": "google_ai",
       "fonte": "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide",
       "nota": "Práticas de SEO favorecem descoberta e clareza, não garantem ranking.",
+      "status": "relacao_interna_documentada"
+    },
+    {
+      "origem": "c-30f50f7fa4fa466a",
+      "relacao_local": "alias_editorial_de",
+      "destino": "c-086dc8644ad982d2",
+      "fonte_id": "catalogo",
+      "fonte": "https://github.com/dapuraaeo/semantica/blob/main/wikidata/inventario-de-conceitos.csv",
+      "nota": "Uma única referência externa Q180711; SEO permanece abreviação local e nó legado, não outro item.",
       "status": "relacao_interna_documentada"
     }
   ]

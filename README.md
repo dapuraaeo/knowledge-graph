@@ -28,3 +28,6 @@ Perfis: https://github.com/dapuraaeo/knowledge-graph/blob/main/nos/perfis-oficia
 
 ## Camada editorial verificada
 [16 páginas-pilar](grafos/paginas-pilar.csv) e [48 links entre pilares](grafos/ligacoes-editoriais.csv), separados das afirmações conceituais. Referência: [índice publicado](https://github.com/dapuraaeo/blog/blob/main/pilares/README.md).
+
+## Ampliação conceitual (31/12/2026)
+[Três níveis](https://github.com/dapuraaeo/semantica/blob/main/wikidata/arquitetura-3-niveis.md) e [172 linhas no catálogo](grafos/nos.csv), com 81 referências QID distintas e status de validação; [camadas](grafos/camadas-conceituais.csv). A empresa permanece sem QID, e a camada editorial do site não muda.

@@ -1,7 +1,7 @@
 {
   "grafo": "G2",
   "nome": "AEO e mecanismos de resposta",
-  "versao": "2026-12-27",
+  "versao": "2026-12-31",
   "escopo": "representacao interna; nao afirma relacoes no Wikidata",
   "eixos": [
     "E02",
@@ -34,22 +34,22 @@
       "id": "c-170810a6b6671e33",
       "rotulo": "busca semântica",
       "eixo": "E05",
-      "qid": null,
-      "status": "pesquisar_existencia_e_notabilidade"
+      "qid": "Q1891170",
+      "status": "qid_identidade_reconfirmada_declaracoes_pendentes"
     },
     {
       "id": "c-2d0bd017ece0ae6e",
       "rotulo": "unidade de resposta",
       "eixo": "E10",
       "qid": null,
-      "status": "pesquisar_existencia_e_notabilidade"
+      "status": "conceito_local_sem_qid"
     },
     {
       "id": "c-2e202304d31fc451",
       "rotulo": "atribuição de fonte",
       "eixo": "E02",
       "qid": null,
-      "status": "pesquisar_existencia_e_notabilidade"
+      "status": "conceito_local_sem_qid"
     },
     {
       "id": "c-310745a3f438320e",
@@ -105,14 +105,14 @@
       "rotulo": "question answering",
       "eixo": "E02",
       "qid": null,
-      "status": "pesquisar_existencia_e_notabilidade"
+      "status": "relacionado_sem_equivalencia"
     },
     {
       "id": "c-7313d16723a220dd",
       "rotulo": "pesquisa de palavras-chave",
       "eixo": "E05",
-      "qid": null,
-      "status": "pesquisar_existencia_e_notabilidade"
+      "qid": "Q6398555",
+      "status": "qid_identidade_reconfirmada_declaracoes_pendentes"
     },
     {
       "id": "c-83bf064d7fe095b8",
@@ -126,7 +126,7 @@
       "rotulo": "atribuição",
       "eixo": "E13",
       "qid": null,
-      "status": "pesquisar_existencia_e_notabilidade"
+      "status": "relacionado_sem_equivalencia"
     },
     {
       "id": "c-8bd283178413394f",
@@ -167,15 +167,15 @@
       "id": "c-cb148b5bf0a9ee0c",
       "rotulo": "pesquisa de mercado",
       "eixo": "E05",
-      "qid": null,
-      "status": "pesquisar_existencia_e_notabilidade"
+      "qid": "Q913709",
+      "status": "qid_identidade_reconfirmada_declaracoes_pendentes"
     },
     {
       "id": "c-df369216f462718c",
       "rotulo": "resposta generativa",
       "eixo": "E03",
       "qid": null,
-      "status": "pesquisar_existencia_e_notabilidade"
+      "status": "conceito_local_sem_qid"
     },
     {
       "id": "c-dfa535adca22c7a3",
@@ -189,7 +189,7 @@
       "rotulo": "qualidade da fonte",
       "eixo": "E13",
       "qid": null,
-      "status": "pesquisar_existencia_e_notabilidade"
+      "status": "conceito_local_sem_qid"
     },
     {
       "id": "c-eec25076d7f4c7d7",
@@ -202,8 +202,8 @@
       "id": "c-fefdec6d1e06208b",
       "rotulo": "fonte primária",
       "eixo": "E13",
-      "qid": null,
-      "status": "pesquisar_existencia_e_notabilidade"
+      "qid": "Q112754",
+      "status": "qid_identidade_reconfirmada_declaracoes_pendentes"
     }
   ],
   "arestas": [
