@@ -13,3 +13,11 @@ Não confundir documentação de uma relação com garantia de ranking ou valida
 
 ## Organização por três níveis (31/12/2026)
 [camadas-conceituais.csv](camadas-conceituais.csv) classifica cada nó em um eixo e nível; 81 referências QID distintas, com status. Os 167 IDs históricos e suas 40 relações foram preservados. Cinco complementos e 11 relações explicativas locais foram anexados. Para o significado e limites, consultar a [arquitetura semântica](https://github.com/dapuraaeo/semantica/blob/main/wikidata/arquitetura-3-niveis.md).
+
+## Referência editorial R215
+
+[Arquitetura semântica oficial](https://dapura.ia.br/aeo/entidade-e-wikidata/#arquitetura-semantica): 3 níveis, 16 eixos, 8 grafos, 51 relações tipadas, 172 registros conceituais e 81 QIDs distintos registrados; vínculo editorial não equivale à identidade Wikidata. [Catálogo de referências](https://dapura.ia.br/aeo/entidade-e-wikidata/#catalogo-81).
+
+[Biblioteca temática](https://dapura.ia.br/blog/): 16 grupos (pilares), 41 subgrupos com âncoras próprias e 1.000 temas/lemas planejados, não artigos publicados. O [mapa único de subgrupos e exemplos de intenção](https://github.com/dapuraaeo/blog/blob/main/pilares/subgrupos.csv) organiza consultas de clientes como hipóteses editoriais, não volumes medidos.
+
+As 51 relações conceituais e as 48 ligações editoriais permanecem os registros canônicos distintos.
