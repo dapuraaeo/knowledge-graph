@@ -1,0 +1,52 @@
+origem,relacao,destino,evidencia
+https://dapura.ia.br/#organizacao,publica,https://dapuraaeo.blogspot.com/#blog,publicador confirmado no Schema
+https://dapuraaeo.blogspot.com/#blog,parte_de,https://dapuraaeo.blogspot.com/#site,Schema isPartOf
+https://dapuraaeo.blogspot.com/2026/12/blog-post.html#artigo,parte_de,https://dapuraaeo.blogspot.com/#blog,Schema isPartOf
+https://dapuraaeo.blogspot.com/2026/12/blog-post.html#artigo,pagina_principal,https://dapuraaeo.blogspot.com/2026/12/blog-post.html,Schema mainEntityOfPage
+https://dapuraaeo.blogspot.com/2026/12/blog-post.html#artigo,referencia,https://dapura.ia.br/aeo/o-que-e-aeo/,link editorial no artigo
+https://dapuraaeo.blogspot.com/2026/12/blog-post.html#artigo,referencia,https://dapura.ia.br/aeo/grafo-semantico/,link editorial no artigo
+https://dapuraaeo.blogspot.com/2026/12/blog-post.html#artigo,referencia,https://dapura.ia.br/aeo/auditoria/,link editorial no artigo
+https://dapuraaeo.blogspot.com/#indicadores,referencia,https://dapura.ia.br/#painel-a-vista,seção pública
+https://dapuraaeo.blogspot.com/#indicadores,referencia,https://dapuraaeo.blogspot.com/#eixo-13,taxonomia
+https://dapuraaeo.blogspot.com/#indicadores,referencia,https://dapuraaeo.blogspot.com/#eixo-14,taxonomia
+https://dapuraaeo.blogspot.com/#eixo-01-sub-1,referencia_editorial,https://dapura.ia.br/blog/seo-e-mecanismos-de-busca/#seo-e-busca-organica,taxonomia institucional E01-S01
+https://dapuraaeo.blogspot.com/#eixo-01-sub-2,referencia_editorial,https://dapura.ia.br/blog/seo-e-mecanismos-de-busca/#resultados-e-classificacao,taxonomia institucional E01-S02
+https://dapuraaeo.blogspot.com/#eixo-01-sub-3,referencia_editorial,https://dapura.ia.br/blog/seo-e-mecanismos-de-busca/#seo-tecnico-e-local,taxonomia institucional E01-S03
+https://dapuraaeo.blogspot.com/#eixo-02-sub-1,referencia_editorial,https://dapura.ia.br/blog/aeo-e-mecanismos-de-resposta/#fundamentos-e-mecanismos-de-resposta,taxonomia institucional E02-S01
+https://dapuraaeo.blogspot.com/#eixo-02-sub-2,referencia_editorial,https://dapura.ia.br/blog/aeo-e-mecanismos-de-resposta/#snippets-e-busca-conversacional,taxonomia institucional E02-S02
+https://dapuraaeo.blogspot.com/#eixo-03-sub-1,referencia_editorial,https://dapura.ia.br/blog/geo-e-busca-generativa/#fundamentos-e-evolucao-da-busca-generativa,taxonomia institucional E03-S01
+https://dapuraaeo.blogspot.com/#eixo-03-sub-2,referencia_editorial,https://dapura.ia.br/blog/geo-e-busca-generativa/#visibilidade-e-experiencias-generativas,taxonomia institucional E03-S02
+https://dapuraaeo.blogspot.com/#eixo-04-sub-1,referencia_editorial,https://dapura.ia.br/blog/inteligencia-artificial-e-modelos-de-linguagem/#modelos-de-linguagem-e-fundamentacao,taxonomia institucional E04-S01
+https://dapuraaeo.blogspot.com/#eixo-04-sub-2,referencia_editorial,https://dapura.ia.br/blog/inteligencia-artificial-e-modelos-de-linguagem/#chatgpt-gemini-copilot-e-perplexity,taxonomia institucional E04-S02
+https://dapuraaeo.blogspot.com/#eixo-05-sub-1,referencia_editorial,https://dapura.ia.br/blog/pesquisa-intencao-e-comportamento-de-busca/#intencao-jornada-e-palavras-chave,taxonomia institucional E05-S01
+https://dapuraaeo.blogspot.com/#eixo-05-sub-2,referencia_editorial,https://dapura.ia.br/blog/pesquisa-intencao-e-comportamento-de-busca/#busca-semantica-e-comportamento-sem-clique,taxonomia institucional E05-S02
+https://dapuraaeo.blogspot.com/#eixo-06-sub-1,referencia_editorial,https://dapura.ia.br/blog/recuperacao-e-processamento-da-informacao/#busca-vetorial-e-embeddings,taxonomia institucional E06-S01
+https://dapuraaeo.blogspot.com/#eixo-06-sub-2,referencia_editorial,https://dapura.ia.br/blog/recuperacao-e-processamento-da-informacao/#recuperacao-e-ordenacao-de-resultados,taxonomia institucional E06-S02
+https://dapuraaeo.blogspot.com/#eixo-07-sub-1,referencia_editorial,https://dapura.ia.br/blog/engenharia-semantica-e-web-semantica/#web-semantica-rdf-sparql-e-dados-ligados,taxonomia institucional E07-S01
+https://dapuraaeo.blogspot.com/#eixo-07-sub-2,referencia_editorial,https://dapura.ia.br/blog/engenharia-semantica-e-web-semantica/#ontologias-taxonomias-e-vocabularios,taxonomia institucional E07-S02
+https://dapuraaeo.blogspot.com/#eixo-07-sub-3,referencia_editorial,https://dapura.ia.br/blog/engenharia-semantica-e-web-semantica/#interoperabilidade-e-consistencia,taxonomia institucional E07-S03
+https://dapuraaeo.blogspot.com/#eixo-08-sub-1,referencia_editorial,https://dapura.ia.br/blog/entidades-e-grafos-de-conhecimento/#entidades-identidade-e-desambiguacao,taxonomia institucional E08-S01
+https://dapuraaeo.blogspot.com/#eixo-08-sub-2,referencia_editorial,https://dapura.ia.br/blog/entidades-e-grafos-de-conhecimento/#grafos-e-bases-de-conhecimento,taxonomia institucional E08-S02
+https://dapuraaeo.blogspot.com/#eixo-09-sub-1,referencia_editorial,https://dapura.ia.br/blog/schema-org-e-dados-estruturados/#schema-org-json-ld-e-dados-estruturados,taxonomia institucional E09-S01
+https://dapuraaeo.blogspot.com/#eixo-09-sub-2,referencia_editorial,https://dapura.ia.br/blog/schema-org-e-dados-estruturados/#entidade-servico-site-e-sameas,taxonomia institucional E09-S02
+https://dapuraaeo.blogspot.com/#eixo-09-sub-3,referencia_editorial,https://dapura.ia.br/blog/schema-org-e-dados-estruturados/#metadados-faq-e-navegacao-estruturada,taxonomia institucional E09-S03
+https://dapuraaeo.blogspot.com/#eixo-09-sub-4,referencia_editorial,https://dapura.ia.br/blog/schema-org-e-dados-estruturados/#llms-txt-e-formatos-de-referencia,taxonomia institucional E09-S04
+https://dapuraaeo.blogspot.com/#eixo-10-sub-1,referencia_editorial,https://dapura.ia.br/blog/conteudo-e-arquitetura-editorial/#arquitetura-agrupamento-e-interligacao,taxonomia institucional E10-S01
+https://dapuraaeo.blogspot.com/#eixo-10-sub-2,referencia_editorial,https://dapura.ia.br/blog/conteudo-e-arquitetura-editorial/#unidades-de-resposta-faq-e-blog-tecnico,taxonomia institucional E10-S02
+https://dapuraaeo.blogspot.com/#eixo-10-sub-3,referencia_editorial,https://dapura.ia.br/blog/conteudo-e-arquitetura-editorial/#estrategia-implantacao-e-governanca-editorial,taxonomia institucional E10-S03
+https://dapuraaeo.blogspot.com/#eixo-10-sub-4,referencia_editorial,https://dapura.ia.br/blog/conteudo-e-arquitetura-editorial/#distribuicao-e-comunidades-digitais,taxonomia institucional E10-S04
+https://dapuraaeo.blogspot.com/#eixo-11-sub-1,referencia_editorial,https://dapura.ia.br/blog/rastreamento-indexacao-e-infraestrutura-web/#rastreamento-sitemap-e-robots-txt,taxonomia institucional E11-S01
+https://dapuraaeo.blogspot.com/#eixo-11-sub-2,referencia_editorial,https://dapura.ia.br/blog/rastreamento-indexacao-e-infraestrutura-web/#indexacao-canonical-e-versoes-de-url,taxonomia institucional E11-S02
+https://dapuraaeo.blogspot.com/#eixo-11-sub-3,referencia_editorial,https://dapura.ia.br/blog/rastreamento-indexacao-e-infraestrutura-web/#http-html-e-disponibilidade,taxonomia institucional E11-S03
+https://dapuraaeo.blogspot.com/#eixo-12-sub-1,referencia_editorial,https://dapura.ia.br/blog/presenca-digital-autoridade-e-reputacao/#servicos-aeo-e-contratacao,taxonomia institucional E12-S01
+https://dapuraaeo.blogspot.com/#eixo-12-sub-2,referencia_editorial,https://dapura.ia.br/blog/presenca-digital-autoridade-e-reputacao/#perfis-reputacao-presenca-e-identidade-de-marca,taxonomia institucional E12-S02
+https://dapuraaeo.blogspot.com/#eixo-12-sub-3,referencia_editorial,https://dapura.ia.br/blog/presenca-digital-autoridade-e-reputacao/#relacoes-publicas-e-documentacao-tecnica,taxonomia institucional E12-S03
+https://dapuraaeo.blogspot.com/#eixo-13-sub-1,referencia_editorial,https://dapura.ia.br/blog/mencoes-citacoes-referencias-e-recomendacoes-por-ia/#fontes-evidencia-cases-e-governanca-de-afirmacoes,taxonomia institucional E13-S01
+https://dapuraaeo.blogspot.com/#eixo-13-sub-2,referencia_editorial,https://dapura.ia.br/blog/mencoes-citacoes-referencias-e-recomendacoes-por-ia/#citacao-e-recomendacao-em-ia,taxonomia institucional E13-S02
+https://dapuraaeo.blogspot.com/#eixo-14-sub-1,referencia_editorial,https://dapura.ia.br/blog/monitoramento-e-mensuracao-de-visibilidade/#diagnostico-auditoria-e-monitoramento-de-marca,taxonomia institucional E14-S01
+https://dapuraaeo.blogspot.com/#eixo-14-sub-2,referencia_editorial,https://dapura.ia.br/blog/monitoramento-e-mensuracao-de-visibilidade/#metricas-de-visibilidade-cliques-e-citacoes,taxonomia institucional E14-S02
+https://dapuraaeo.blogspot.com/#eixo-14-sub-3,referencia_editorial,https://dapura.ia.br/blog/monitoramento-e-mensuracao-de-visibilidade/#search-console-e-bing-webmaster-tools,taxonomia institucional E14-S03
+https://dapuraaeo.blogspot.com/#eixo-15-sub-1,referencia_editorial,https://dapura.ia.br/blog/inteligencia-competitiva-e-benchmarking/#benchmarking-e-comparacao-de-desempenho,taxonomia institucional E15-S01
+https://dapuraaeo.blogspot.com/#eixo-15-sub-2,referencia_editorial,https://dapura.ia.br/blog/inteligencia-competitiva-e-benchmarking/#inteligencia-competitiva-e-lacunas,taxonomia institucional E15-S02
+https://dapuraaeo.blogspot.com/#eixo-16-sub-1,referencia_editorial,https://dapura.ia.br/blog/avaliacao-de-respostas-e-qualidade-da-informacao-gerada-por-ia/#factualidade-exatidao-e-alucinacao,taxonomia institucional E16-S01
+https://dapuraaeo.blogspot.com/#eixo-16-sub-2,referencia_editorial,https://dapura.ia.br/blog/avaliacao-de-respostas-e-qualidade-da-informacao-gerada-por-ia/#reprodutibilidade-e-qualidade-informacional,taxonomia institucional E16-S02
