@@ -39,3 +39,9 @@ Perfis: https://github.com/dapuraaeo/knowledge-graph/blob/main/nos/perfis-oficia
 [Biblioteca temática](https://dapura.ia.br/blog/): 16 grupos (pilares), 41 subgrupos com âncoras próprias e 1.000 temas/lemas planejados, não artigos publicados. O [mapa único de subgrupos e exemplos de intenção](https://github.com/dapuraaeo/blog/blob/main/pilares/subgrupos.csv) organiza consultas de clientes como hipóteses editoriais, não volumes medidos.
 
 As 51 relações conceituais e as 48 ligações editoriais permanecem os registros canônicos distintos.
+
+## R221 — integração editorial do Blogger
+
+[Grafo editorial do canal Blogger](canais/blogger/README.md).
+
+Canal público complementar, mesma entidade institucional e taxonomia de 16 grupos/41 subgrupos; artigos originais, não cópia do site. [Indicadores de IA e AEO](https://dapuraaeo.blogspot.com/#indicadores) referenciam o Painel à Vista oficial. Sem alterações nos QIDs nem promessa de indexação ou resultados.
